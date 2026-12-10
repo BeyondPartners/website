@@ -149,7 +149,7 @@ export default async function FormationIa({ params }) {
                 Devis, relances, mails, rendez-vous
               </p>
               <h2 className="mb-6 max-md:text-[28px]">
-                Ces tâches comptent, mais elles vous éloignent de votre métier.
+                Ces tâches comptent, mais elles vous prennent un temps considérable chaque semaine.
               </h2>
               <p className="text-paragraph mx-auto max-w-[620px] text-lg leading-relaxed">
                 Les agents IA peuvent en prendre une partie en charge. Je vous apprends à les mettre en place vous-même.
