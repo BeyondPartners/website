@@ -1,20 +1,10 @@
 'use client'
 import { ThemeProvider as NextThemesProvider } from 'next-themes'
-import { useEffect, useState } from 'react'
 
+// Pas d'attente du montage côté client : les pages doivent être rendues par le serveur,
+// sinon les moteurs de recherche reçoivent une page vide. next-themes gère lui-même
+// l'écart serveur/client (voir suppressHydrationWarning sur <html>).
 export function ThemeModeProvider({ children, ...props }) {
-  const [mount, setMount] = useState(false)
-
-  useEffect(() => {
-    setMount(true)
-
-    return () => {
-      setMount(false)
-    }
-  }, [])
-
-  if (!mount) return null
-
   return (
     <NextThemesProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange {...props}>
       {children}

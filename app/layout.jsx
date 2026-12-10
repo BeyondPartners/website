@@ -57,7 +57,7 @@ export default async function RootLayout({ children }) {
   const lang = locale === 'en' ? 'en' : 'fr'
 
   return (
-    <html lang={lang}>
+    <html lang={lang} suppressHydrationWarning>
       <body
         className={cn(
           'dark:bg-dark-300 relative overflow-x-hidden bg-white text-base antialiased',
