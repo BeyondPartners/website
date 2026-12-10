@@ -102,7 +102,7 @@ export async function generateMetadata() {
   return {
     title: 'Formation agents IA pour artisans et micro-entrepreneurs',
     description:
-      'Votre formation sur mesure pour automatiser vos tâches répétitives avec l’IA. 14 h, à distance, sans coder, 100 % financée.',
+      'Votre formation sur mesure pour automatiser vos tâches répétitives avec vos agents IA. 14 h, à distance, sans coder, 100 % financée.',
     alternates: {
       canonical: `${base}/fr/formation-ia`,
     },
@@ -126,7 +126,7 @@ export default async function FormationIa({ params }) {
               <h1 className="text-[32px]! leading-[1.15]! tracking-tight sm:text-[36px]! md:text-[40px]! xl:text-[52px]!">
                 <span className="text-dark">Votre formation sur mesure pour automatiser vos </span>
                 <span className="text-accent">tâches répétitives</span>
-                <span className="text-dark"> avec l’IA</span>
+                <span className="text-dark"> avec vos agents IA</span>
               </h1>
               <p className="text-paragraph mx-auto max-w-[760px] text-[15px] leading-relaxed md:text-lg">
                 Artisans et micro-entrepreneurs : je vous propose une formation de{' '}
