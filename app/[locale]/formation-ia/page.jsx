@@ -97,16 +97,62 @@ const BookingButton = () => (
   </div>
 )
 
-export async function generateMetadata() {
+const SEO_TITLE = 'Formation IA financée pour artisans et micro-entrepreneurs'
+const SEO_DESCRIPTION =
+  'Formation sur mesure de 14 h, à distance et sans coder, pour automatiser vos tâches répétitives avec les agents IA. 100 % financée (FAFCEA, AGEFICE, FIF-PL).'
+
+export async function generateMetadata({ params }) {
+  const { locale: raw } = await params
   const base = getSiteUrl()
+  const url = `${base}/fr/formation-ia`
   return {
-    title: 'Formation agents IA pour artisans et micro-entrepreneurs',
-    description:
-      'Votre formation sur mesure pour automatiser vos tâches répétitives avec vos agents IA. 14 h, à distance, sans coder, 100 % financée.',
-    alternates: {
-      canonical: `${base}/fr/formation-ia`,
+    title: { absolute: SEO_TITLE },
+    description: SEO_DESCRIPTION,
+    alternates: { canonical: url },
+    // La page n'existe qu'en français : la version /en ne doit pas être indexée.
+    robots: raw === 'fr' ? { index: true, follow: true } : { index: false, follow: true },
+    openGraph: {
+      type: 'website',
+      locale: 'fr_FR',
+      url,
+      siteName: 'BeyondPartners',
+      title: SEO_TITLE,
+      description: SEO_DESCRIPTION,
+      images: [{ url: `${base}/images/justin_warambourg_headshot_may26.png`, alt: 'Justin, formateur IA' }],
     },
+    twitter: { card: 'summary', title: SEO_TITLE, description: SEO_DESCRIPTION },
   }
+}
+
+function jsonLd(base) {
+  const url = `${base}/fr/formation-ia`
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Course',
+      name: 'Formation aux agents IA pour automatiser vos tâches répétitives',
+      description: SEO_DESCRIPTION,
+      url,
+      inLanguage: 'fr',
+      provider: { '@type': 'Organization', name: 'BeyondPartners', sameAs: base },
+      audience: { '@type': 'Audience', audienceType: 'Artisans, micro-entrepreneurs et TPE' },
+      hasCourseInstance: {
+        '@type': 'CourseInstance',
+        courseMode: 'online',
+        courseWorkload: 'PT14H',
+        instructor: { '@type': 'Person', name: 'Justin Warambourg' },
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: FAQ.items.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ]
 }
 
 export default async function FormationIa({ params }) {
@@ -116,6 +162,10 @@ export default async function FormationIa({ params }) {
 
   return (
     <div className="light-surface min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(getSiteUrl())).replace(/</g, '\\u003c') }}
+      />
       <PrimaryNavbar locale={locale} dict={dict} />
       <main>
         {/* 1. En-tête */}
