@@ -4,7 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import ReactMarkdown from 'react-markdown'
 
-const FinancialBlog = ({ className = 'dark:bg-dark pb-150 pt-150' }) => {
+const FinancialBlog = ({ className = 'pb-150 pt-150' }) => {
   const blogs = getMarkDownData('content/blogs')
 
   return (
@@ -24,9 +24,9 @@ const FinancialBlog = ({ className = 'dark:bg-dark pb-150 pt-150' }) => {
           <div className="grid grid-cols-3 gap-8 max-lg:grid-cols-2 max-md:grid-cols-1">
             {blogs?.slice(0, 3).map((blogItems) => (
               <article
-                className="rounded-medium shadow-nav dark:bg-dark-200 cursor-pointer bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
+                className="rounded-medium shadow-nav cursor-pointer bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
                 key={blogItems.slug}>
-                <div className="h-full rounded border border-dashed border-gray-100 p-6 dark:border-gray-600">
+                <div className="h-full rounded border border-dashed border-gray-100 p-6">
                   <Image
                     src={blogItems.data.thumbnail}
                     alt="service logo"
@@ -45,7 +45,7 @@ const FinancialBlog = ({ className = 'dark:bg-dark pb-150 pt-150' }) => {
                       <p>{blogItems.data.author}</p>
                       <span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="5" height="6" viewBox="0 0 5 6" fill="none">
-                          <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0] dark:fill-[#3B3C39]" />
+                          <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0]" />
                         </svg>
                       </span>
                       <p>{blogItems.data.date}</p>

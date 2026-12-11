@@ -6,7 +6,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 const FooterV2 = () => {
   return (
-    <footer className="dark:bg-dark-300 relative overflow-hidden bg-white pt-150 max-md:pt-20">
+    <footer className="relative overflow-hidden bg-white pt-150 max-md:pt-20">
       <div className="relative z-10 container">
         <div className="absolute top-1/2 left-1/2 -z-10 flex -translate-x-1/2 -translate-y-1/2 max-md:flex-col">
           <div className="bg-primary-200/20 max-1xl:h-[335px] max-1xl:w-[335px] 1xl:h-[442px] 1xl:w-[442px] rounded-full blur-[145px]"></div>
@@ -36,15 +36,11 @@ const FooterV2 = () => {
           </div>
         </div>
         <div className="seperator mb-10">
-          <Image
-            src={footerSeperator}
-            alt="footer-seperator"
-            className="w-full object-cover max-md:h-[1px] dark:hidden"
-          />
+          <Image src={footerSeperator} alt="footer-seperator" className="w-full object-cover max-md:h-[1px]" />
           <Image
             src={footerSeperatorDark}
             alt="footer-seperator"
-            className="hidden w-full object-cover max-md:h-[1px] dark:block"
+            className="hidden w-full object-cover max-md:h-[1px]"
           />
         </div>
         <div className="mb-20 grid grid-cols-12 max-lg:gap-y-10 max-lg:text-center">
@@ -55,7 +51,7 @@ const FooterV2 = () => {
                 <li key={items.id}>
                   <Link
                     href={items.link}
-                    className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:text-white dark:before:bg-white">
+                    className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100">
                     {items.name}
                   </Link>
                 </li>
@@ -69,7 +65,7 @@ const FooterV2 = () => {
                 <li key={items.id}>
                   <Link
                     href={items.link}
-                    className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:text-white dark:before:bg-white">
+                    className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100">
                     {items.name}
                   </Link>
                 </li>
@@ -82,7 +78,7 @@ const FooterV2 = () => {
             <p className="mb-3">
               <Link
                 href={`mailto:${FooterData.email}`}
-                className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:text-white dark:before:bg-white">
+                className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100">
                 {FooterData.email}
               </Link>
             </p>
@@ -90,7 +86,7 @@ const FooterV2 = () => {
             <p className="mb-3">
               <Link
                 href={`tel:${FooterData.phone.split(' ').join('')}`}
-                className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:text-white dark:before:bg-white">
+                className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100">
                 {FooterData.phone}
               </Link>
             </p>
@@ -103,7 +99,7 @@ const FooterV2 = () => {
                   <input
                     type="text"
                     placeholder="Enter your email"
-                    className="placeholder:text-light text-light focus:border-primary dark:bg-dark-200 dark:focus:border-primary h-full rounded-[60px] border border-gray-200 bg-transparent bg-white ps-5 leading-[1.5] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none max-lg:col-span-full max-lg:py-3.5 lg:col-span-8 dark:border-[#31332F] dark:placeholder:text-[#A1A49D]"
+                    className="placeholder:text-light text-light focus:border-primary h-full rounded-[60px] border border-gray-200 bg-transparent bg-white ps-5 leading-[1.5] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none max-lg:col-span-full max-lg:py-3.5 lg:col-span-8"
                   />
                   <button className="btn max-lg:col-span-full lg:col-span-4">Get Started</button>
                 </div>
@@ -120,7 +116,7 @@ const FooterV2 = () => {
                     <path
                       d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                       stroke=""
-                      className="stroke-paragraph dark:stroke-primary"
+                      className="stroke-paragraph"
                       strokeWidth="1.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -139,7 +135,7 @@ const FooterV2 = () => {
                     <path
                       d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                       stroke=""
-                      className="stroke-paragraph dark:stroke-primary"
+                      className="stroke-paragraph"
                       strokeWidth="1.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -153,15 +149,11 @@ const FooterV2 = () => {
         </div>
 
         <div className="seperator">
-          <Image
-            src={footerSeperator}
-            alt="footer-seperator"
-            className="w-full object-cover max-md:h-[1px] dark:hidden"
-          />
+          <Image src={footerSeperator} alt="footer-seperator" className="w-full object-cover max-md:h-[1px]" />
           <Image
             src={footerSeperatorDark}
             alt="footer-seperator"
-            className="hidden w-full object-cover max-md:h-[1px] dark:block"
+            className="hidden w-full object-cover max-md:h-[1px]"
           />
         </div>
 
@@ -172,7 +164,7 @@ const FooterV2 = () => {
               <li>
                 <Link
                   href="/mentions-legales"
-                  className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:text-white dark:before:bg-white">
+                  className="text-paragraph before:bg-paragraph relative inline-block overflow-hidden text-base capitalize before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100">
                   Mentions Légales
                 </Link>
               </li>

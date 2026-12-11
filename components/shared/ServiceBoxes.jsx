@@ -20,23 +20,11 @@ const ServiceBoxes = () => {
       variants={fadeUpAnimation}>
       {ServiceData?.map((items) => (
         <div
-          className="rounded-medium shadow-nav dark:bg-dark-200 relative scale-100 bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
+          className="rounded-medium shadow-nav relative scale-100 bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
           key={items.id}>
-          <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
-            <Image
-              src={items.iconLight}
-              alt="service logo"
-              className="mb-6 inline-block dark:hidden"
-              width={40}
-              height={40}
-            />
-            <Image
-              src={items.iconDark}
-              alt="service logo"
-              className="mb-6 hidden dark:inline-block"
-              width={40}
-              height={40}
-            />
+          <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
+            <Image src={items.iconLight} alt="service logo" className="mb-6 inline-block" width={40} height={40} />
+            <Image src={items.iconDark} alt="service logo" className="mb-6 hidden" width={40} height={40} />
             <Link href={`/services/${items.slug}`} className="block">
               <h3 className="mb-2.5">{items.title}</h3>
             </Link>

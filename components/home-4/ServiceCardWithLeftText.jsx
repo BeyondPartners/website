@@ -87,11 +87,11 @@ export default function ServiceCardWithLeftText() {
             <div className="grid grid-cols-2 gap-8 max-md:grid-cols-1">
               {servicesCard.map((service) => (
                 <div
-                  className="rounded-medium shadow-nav dark:bg-dark-200 relative scale-100 bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
+                  className="rounded-medium shadow-nav relative scale-100 bg-white p-2.5 transition-transform duration-500 hover:scale-105 hover:transition-transform hover:duration-500"
                   key={service.id}>
-                  <div className="dark:border-opacity-15 rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
-                    <Image src={service.svg} alt="service logo" className="mb-6 inline-block dark:hidden" />
-                    <Image src={service.darkSvg} alt="service logo" className="mb-6 hidden dark:inline-block" />
+                  <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
+                    <Image src={service.svg} alt="service logo" className="mb-6 inline-block" />
+                    <Image src={service.darkSvg} alt="service logo" className="mb-6 hidden" />
 
                     <Link href={`/services/${service.slug}`} className="block">
                       <h3 className="mb-2.5">{service.title}</h3>

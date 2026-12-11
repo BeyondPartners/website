@@ -23,13 +23,13 @@ export default function FAQWithLeftText() {
             <Image
               src={analyticsFaq}
               alt="banking image"
-              className="max-w-[350px] sm:max-w-[420px] lg:max-w-[320px] xl:max-w-[420px] dark:hidden"
+              className="max-w-[350px] sm:max-w-[420px] lg:max-w-[320px] xl:max-w-[420px]"
               placeholder="blur"
             />
             <Image
               src={analyticsDarkFaq}
               alt="banking image"
-              className="hidden max-w-[350px] sm:max-w-[420px] lg:max-w-[320px] xl:max-w-[420px] dark:inline-block"
+              className="hidden max-w-[350px] sm:max-w-[420px] lg:max-w-[320px] xl:max-w-[420px]"
               placeholder="blur"
             />
           </motion.figure>
@@ -40,13 +40,8 @@ export default function FAQWithLeftText() {
             initial="initial"
             animate={controlAnimation}
             variants={fadeFromRightAnimation3}>
-            <Image src={analyticsFaqShape} alt="banking image" className="dark:hidden" placeholder="blur" />
-            <Image
-              src={analyticsFaqShapeDark}
-              alt="banking image"
-              className="hidden dark:inline-block"
-              placeholder="blur"
-            />
+            <Image src={analyticsFaqShape} alt="banking image" className="" placeholder="blur" />
+            <Image src={analyticsFaqShapeDark} alt="banking image" className="hidden" placeholder="blur" />
           </motion.div>
         </div>
 

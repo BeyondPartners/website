@@ -36,8 +36,8 @@ const Hero = () => {
           </div>
         </div>
       ) : null}
-      <section className="hero crypto-hero cursor-fancy dark:bg-dark-300 relative overflow-hidden bg-white pt-[230px] pb-150 max-lg:pt-40 max-lg:pb-150">
-        <div className="absolute top-0 left-1/2 max-w-full -translate-x-1/2 dark:hidden">
+      <section className="hero crypto-hero cursor-fancy relative overflow-hidden bg-white pt-[230px] pb-150 max-lg:pt-40 max-lg:pb-150">
+        <div className="absolute top-0 left-1/2 max-w-full -translate-x-1/2">
           <svg width="1920" height="880" viewBox="0 0 1920 880" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M0 0H1920V880H0V0Z" fill="url(#paint0_linear_641_4990)" />
             <g opacity="0.5">
@@ -101,7 +101,7 @@ const Hero = () => {
             </defs>
           </svg>
         </div>
-        <div className="absolute top-0 left-1/2 hidden max-w-full -translate-x-1/2 dark:block">
+        <div className="absolute top-0 left-1/2 hidden max-w-full -translate-x-1/2">
           <svg width="1920" height="880" viewBox="0 0 1920 880" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M0 0H1920V880H0V0Z" fill="url(#paint0_linear_1119_5836)" />
             <g opacity="0.5">
@@ -199,21 +199,15 @@ const Hero = () => {
                   <Link href="/contact" className="btn cursor-fancy">
                     Started free trial
                   </Link>
-                  <Link
-                    href="/price "
-                    className="btn-outline cursor-fancy dark:!text-paragraph bg-white dark:!bg-white">
+                  <Link href="/price " className="btn-outline cursor-fancy bg-white">
                     View plan and pricing
                   </Link>
                 </div>
               </div>
 
               <div className="seperator">
-                <Image src={footerSeperator} alt="footer-seperator" className="w-full object-cover dark:hidden" />
-                <Image
-                  src={footerSeperatorDark}
-                  alt="footer-seperator dark"
-                  className="hidden w-full object-cover dark:block"
-                />
+                <Image src={footerSeperator} alt="footer-seperator" className="w-full object-cover" />
+                <Image src={footerSeperatorDark} alt="footer-seperator dark" className="hidden w-full object-cover" />
               </div>
 
               <ul className="mx-auto mt-20 flex max-w-[815px] items-center justify-between max-lg:mt-5 max-md:flex-col max-md:gap-5">
@@ -255,9 +249,9 @@ const Hero = () => {
             </FadeUpAnimation>
             <FadeUpAnimation className="relative col-span-12 mx-auto xl:col-span-11 xl:col-start-2">
               <div className="relative z-10">
-                <div className="bg-primary-200/20 dark:bg-primary-200/20 1xl:h-[442px] absolute top-32 left-1/2 -z-10 h-[330px] w-10/12 -translate-x-1/2 rounded-full blur-[80px] max-lg:top-8 max-md:-top-32 max-md:w-[330px] xl:h-[442px]"></div>
+                <div className="bg-primary-200/20 1xl:h-[442px] absolute top-32 left-1/2 -z-10 h-[330px] w-10/12 -translate-x-1/2 rounded-full blur-[80px] max-lg:top-8 max-md:-top-32 max-md:w-[330px] xl:h-[442px]"></div>
 
-                <div className="rounded-medium shadow-nav dark:bg-dark-200 relative bg-white p-2.5">
+                <div className="rounded-medium shadow-nav relative bg-white p-2.5">
                   <Image src={videoBG} alt="service images" className="w-full rounded" />
                   <Link
                     href=""

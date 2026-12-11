@@ -23,7 +23,7 @@ const NewsLetter = () => {
                   <input
                     type="text"
                     placeholder="Enter your email"
-                    className="placeholder:text-light text-light focus:border-primary dark:bg-dark-200 dark:focus:border-primary h-full rounded-[60px] border border-gray-200 bg-transparent bg-white ps-5 leading-[1.75] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none max-lg:col-span-full max-lg:py-3.5 lg:col-span-8 dark:border-[#31332F] dark:placeholder:text-[#A1A49D]"
+                    className="placeholder:text-light text-light focus:border-primary h-full rounded-[60px] border border-gray-200 bg-transparent bg-white ps-5 leading-[1.75] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none max-lg:col-span-full max-lg:py-3.5 lg:col-span-8"
                   />
                   <button className="btn max-lg:col-span-full lg:col-span-4">Get Started</button>
                 </div>
@@ -40,7 +40,7 @@ const NewsLetter = () => {
                     <path
                       d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                       stroke=""
-                      className="stroke-paragraph dark:stroke-primary"
+                      className="stroke-paragraph"
                       strokeWidth="1.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -59,7 +59,7 @@ const NewsLetter = () => {
                     <path
                       d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                       stroke=""
-                      className="stroke-paragraph dark:stroke-primary"
+                      className="stroke-paragraph"
                       strokeWidth="1.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"

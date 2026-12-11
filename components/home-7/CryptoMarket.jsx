@@ -54,8 +54,8 @@ const CryptoMarket = () => {
         <div className="cryptoMarketItems max-xs:gap-x-0 max-xs:gap-y-8 grid grid-cols-12 gap-8 [&>*:nth-child(2)]:sm:col-span-12 [&>*:nth-child(2)]:lg:col-span-4">
           {cryptoMarketItems.map((items) =>
             items.isFeatured ? (
-              <div className="rounded-medium shadow-nav dark:bg-dark-200 col-span-12 bg-white p-2.5" key={items.id}>
-                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+              <div className="rounded-medium shadow-nav col-span-12 bg-white p-2.5" key={items.id}>
+                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                   <div className="grid grid-cols-12 gap-6">
                     <div className="1xl:col-span-7 1xl:pr-20 col-span-12 md:col-span-6">
                       <h3 className="mb-8 leading-8">{items.title}</h3>
@@ -70,14 +70,14 @@ const CryptoMarket = () => {
                         width={480}
                         height={222}
                         alt="image"
-                        className="inline-block w-full rounded-lg max-lg:h-full dark:hidden"
+                        className="inline-block w-full rounded-lg max-lg:h-full"
                       />
                       <Image
                         src={items.imgDark}
                         width={480}
                         height={222}
                         alt="image"
-                        className="hidden w-full rounded-lg max-lg:h-full dark:inline-block"
+                        className="hidden w-full rounded-lg max-lg:h-full"
                       />
                     </div>
                   </div>
@@ -85,23 +85,23 @@ const CryptoMarket = () => {
               </div>
             ) : (
               <div
-                className="rounded-medium shadow-nav dark:bg-dark-200 col-span-12 bg-white p-2.5 sm:col-span-6 lg:col-span-4"
+                className="rounded-medium shadow-nav col-span-12 bg-white p-2.5 sm:col-span-6 lg:col-span-4"
                 key={items.id}>
-                <div className="flex h-full flex-col rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+                <div className="flex h-full flex-col rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                   <div className="cryptoMarketItems-image">
                     <Image
                       src={items.imgLight}
                       alt="image"
                       width={307}
                       height={200}
-                      className="inline-block w-full rounded-lg dark:hidden"
+                      className="inline-block w-full rounded-lg"
                     />
                     <Image
                       src={items.imgDark}
                       alt="image"
                       width={307}
                       height={200}
-                      className="hidden w-full rounded-lg dark:inline-block"
+                      className="hidden w-full rounded-lg"
                     />
                   </div>
                   <div className="">

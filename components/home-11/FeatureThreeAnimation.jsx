@@ -27,8 +27,8 @@ const FeatureThreeAnimation = () => {
         animate={controlAnimation1}
         variants={fadeFromLeftAnimation}
         className="absolute -top-[130px] right-auto bottom-auto left-10 h-[150px] w-[250px] lg:-top-[185px] lg:left-15 lg:h-[180px] lg:w-[280px] xl:h-[230px] xl:w-[320px]">
-        <Image src={solutionImage1} alt="vision image" className="w-full dark:hidden" />
-        <Image src={solutionImage1Dark} alt="vision image" className="hidden w-full dark:inline-block" />
+        <Image src={solutionImage1} alt="vision image" className="w-full" />
+        <Image src={solutionImage1Dark} alt="vision image" className="hidden w-full" />
       </motion.div>
       <motion.div
         ref={ref2}
@@ -36,8 +36,8 @@ const FeatureThreeAnimation = () => {
         animate={controlAnimation2}
         variants={fadeFromRightAnimation}
         className="absolute top-12 right-12 bottom-auto left-auto h-[190px] w-[280px] lg:right-20 lg:h-[230px] lg:w-[320px] xl:h-[280px] xl:w-[368px]">
-        <Image src={solutionImage2} alt="vision image" className="w-full dark:hidden" />
-        <Image src={solutionImage2Dark} alt="vision image" className="hidden w-full dark:inline-block" />
+        <Image src={solutionImage2} alt="vision image" className="w-full" />
+        <Image src={solutionImage2Dark} alt="vision image" className="hidden w-full" />
       </motion.div>
       <motion.div
         ref={ref3}
@@ -45,8 +45,8 @@ const FeatureThreeAnimation = () => {
         animate={controlAnimation3}
         variants={fadeUpAnimation}
         className="absolute top-auto right-auto -bottom-[70px] left-[175px] aspect-video w-[150px] lg:-bottom-[86px] lg:left-[200px] lg:w-[170px]">
-        <Image src={solution3Image} alt="vision image" className="w-full dark:hidden" />
-        <Image src={solutionImage3Dark} alt="vision image" className="hidden w-full dark:inline-block" />
+        <Image src={solution3Image} alt="vision image" className="w-full" />
+        <Image src={solutionImage3Dark} alt="vision image" className="hidden w-full" />
       </motion.div>
     </>
   )

@@ -64,8 +64,8 @@ export default function CookieConsent({ gaId, locale, strings }) {
           role="dialog"
           aria-live="polite"
           aria-labelledby="cookie-consent-title"
-          className="dark:bg-dark-200 fixed inset-x-4 bottom-4 z-[9999] mx-auto max-w-[560px] rounded-2xl border border-gray-200 bg-white p-6 text-left shadow-[0_12px_40px_rgba(0,0,0,0.12)] sm:left-6 sm:mx-0 dark:border-[#313330]">
-          <p id="cookie-consent-title" className="mb-2 font-semibold text-[#0A0A0A] dark:text-white">
+          className="fixed inset-x-4 bottom-4 z-[9999] mx-auto max-w-[560px] rounded-2xl border border-gray-200 bg-white p-6 text-left shadow-[0_12px_40px_rgba(0,0,0,0.12)] sm:left-6 sm:mx-0">
+          <p id="cookie-consent-title" className="mb-2 font-semibold text-[#0A0A0A]">
             {strings.title}
           </p>
           <p className="text-paragraph mb-5 text-sm leading-relaxed">

@@ -13,7 +13,7 @@ import heroShapeCoin from '@/public/images/home-7-img/coin.png'
 
 const Hero = () => {
   return (
-    <section className="dark:bg-paragraph relative bg-white pt-[180px] pb-[100px] lg:pt-[210px] lg:pb-[100px]">
+    <section className="relative bg-white pt-[180px] pb-[100px] lg:pt-[210px] lg:pb-[100px]">
       <div className="relative z-10 container">
         <div className="space-y-5 text-center">
           <p className="section-tagline">Keep an eye on your finances</p>
@@ -39,39 +39,23 @@ const Hero = () => {
           </Link>
         </div>
         <div className="relative z-10 grid grid-cols-12 items-center gap-5 max-lg:gap-y-10">
-          <FadeUpAnimation className="dark:after:from-dark-gradient/0 dark:after:via-dark-gradient/60 dark:after:to-dark-gradient/100 relative col-span-10 col-start-2 mx-auto h-full after:absolute after:top-0 after:left-0 after:z-10 after:h-full after:w-full after:bg-gradient-to-b after:from-white/0 after:from-10% after:via-white/60 after:via-30% after:to-white/100 after:to-100%">
+          <FadeUpAnimation className="relative col-span-10 col-start-2 mx-auto h-full after:absolute after:top-0 after:left-0 after:z-10 after:h-full after:w-full after:bg-gradient-to-b after:from-white/0 after:from-10% after:via-white/60 after:via-30% after:to-white/100 after:to-100%">
             <div className="relative z-10">
               <div className="absolute top-20 left-1/2 -z-10 flex -translate-x-1/2 -translate-y-1/2 max-md:hidden max-md:flex-col">
                 <div className="max-1xl:w-[335px] max-1xl:h-[335px] 1xl:w-[442px] 1xl:h-[442px] bg-primary-200/25 rounded-full blur-[145px] max-md:ml-0"></div>
               </div>
               <div className="absolute -top-150 left-1/2 -z-20 -translate-x-1/2">
-                <Image src={heroShapeWorld} alt="crypto-hero-light" className="inline-block dark:hidden" />
-                <Image src={heroShapeWorldDark} alt="crypto-hero-light" className="hidden dark:inline-block" />
+                <Image src={heroShapeWorld} alt="crypto-hero-light" className="inline-block" />
+                <Image src={heroShapeWorldDark} alt="crypto-hero-light" className="hidden" />
               </div>
               <div className="w-10/12">
-                <Image
-                  src={heroGraph}
-                  alt="crypto-hero-light"
-                  className="rounded-medium inline-block w-full dark:hidden"
-                />
-                <Image
-                  src={heroGraphDark}
-                  alt="crypto-hero-light"
-                  className="rounded-medium hidden w-full dark:inline-block"
-                />
+                <Image src={heroGraph} alt="crypto-hero-light" className="rounded-medium inline-block w-full" />
+                <Image src={heroGraphDark} alt="crypto-hero-light" className="rounded-medium hidden w-full" />
               </div>
               <div className="absolute -top-15 right-0 w-2/5">
                 <Image src={heroShapeCoin} alt="" className="absolute top-16 -left-16" />
-                <Image
-                  src={heroDevice}
-                  alt="crypto-hero-light"
-                  className="rounded-medium inline-block w-full dark:hidden"
-                />
-                <Image
-                  src={heroDeviceDark}
-                  alt="crypto-hero-light"
-                  className="rounded-medium hidden w-full dark:inline-block"
-                />
+                <Image src={heroDevice} alt="crypto-hero-light" className="rounded-medium inline-block w-full" />
+                <Image src={heroDeviceDark} alt="crypto-hero-light" className="rounded-medium hidden w-full" />
               </div>
             </div>
           </FadeUpAnimation>

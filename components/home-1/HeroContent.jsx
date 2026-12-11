@@ -16,7 +16,7 @@ const HeroContent = () => {
         <p className="mb-8 font-medium uppercase max-lg:mb-4">50k+ Trusted Businesses</p>
         <h1 className="mb-12 max-md:mb-8">
           Make your {/*  */}
-          <span className="border-paragraph inline-block rounded-[88px] border-2 bg-[#D9D9D900] px-5 pt-0.5 pb-2.5 leading-none italic dark:border-[#F0F3EA]">
+          <span className="border-paragraph inline-block rounded-[88px] border-2 bg-[#D9D9D900] px-5 pt-0.5 pb-2.5 leading-none italic">
             Finance
           </span>
           more efficient.
@@ -26,11 +26,11 @@ const HeroContent = () => {
           though it looks like it
         </p>
         <form>
-          <div className="dark:bg-dark-200 grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 sm:pl-5 dark:border-[#31332F]">
+          <div className="grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 sm:pl-5">
             <input
               type="text"
               placeholder="Enter your email"
-              className="placeholder:text-light text-light focus:border-primary xs:col-span-8 col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none dark:placeholder:text-[#A1A49D]"
+              className="placeholder:text-light text-light focus:border-primary xs:col-span-8 col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] transition-all duration-300 outline-none focus:outline-none"
             />
             <button className="btn xs:col-span-4 col-span-4 max-lg:!px-3 max-lg:!text-sm">Get Started</button>
           </div>
@@ -39,20 +39,20 @@ const HeroContent = () => {
       <div className="col-span-12 md:col-span-6">
         <div className="relative min-h-[530px] w-full max-md:min-h-[400px] lg:ml-15">
           <div className="absolute !top-1/2 !left-1/2 -translate-x-1/2 -translate-y-1/2">
-            <Image src={heroCircleLight} alt="hero Image" className="inline-block h-auto w-auto dark:hidden" />
-            <Image src={heroCircleDark} alt="hero Image" className="hidden h-auto w-auto dark:inline-block" />
+            <Image src={heroCircleLight} alt="hero Image" className="inline-block h-auto w-auto" />
+            <Image src={heroCircleDark} alt="hero Image" className="hidden h-auto w-auto" />
           </div>
           <div className="absolute !top-15 !-left-[40px] max-lg:!left-0 max-lg:aspect-video max-lg:w-[220px] max-md:!top-5 lg:!-top-[20px]">
-            <Image src={heroPolicyLight} alt="hero Image" className="inline-block h-auto w-auto dark:hidden" />
-            <Image src={heroPolicyDark} alt="hero Image" className="hidden h-auto w-auto dark:inline-block" />
+            <Image src={heroPolicyLight} alt="hero Image" className="inline-block h-auto w-auto" />
+            <Image src={heroPolicyDark} alt="hero Image" className="hidden h-auto w-auto" />
           </div>
           <div className="absolute !bottom-[150px] !left-[50px] max-lg:aspect-square max-lg:w-28 max-md:!bottom-[70px] max-md:!left-[50px] lg:!bottom-0 lg:!left-[45px] xl:!left-[85px]">
-            <Image src={heroRatingLight} alt="hero Image" className="inline-block h-auto w-auto dark:hidden" />
-            <Image src={heroRatingDark} alt="hero Image" className="hidden h-auto w-auto dark:inline-block" />
+            <Image src={heroRatingLight} alt="hero Image" className="inline-block h-auto w-auto" />
+            <Image src={heroRatingDark} alt="hero Image" className="hidden h-auto w-auto" />
           </div>
           <div className="lg:!not-sr-only-bottom-[45px] absolute !-right-5 !-bottom-0 max-lg:w-[196px] max-md:!-right-5 max-md:!-bottom-5 lg:right-0 xl:right-[30px]">
-            <Image src={heroChartLight} alt="hero Image" className="inline-block dark:hidden" />
-            <Image src={heroChartDark} alt="hero Image" className="hidden dark:inline-block" />
+            <Image src={heroChartLight} alt="hero Image" className="inline-block" />
+            <Image src={heroChartDark} alt="hero Image" className="hidden" />
           </div>
         </div>
       </div>

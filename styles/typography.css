@@ -1,6 +1,6 @@
 @layer base {
   * {
-    @apply text-paragraph font-Inter dark:text-white;
+    @apply text-paragraph font-Inter;
   }
   h1,
   h2,
@@ -8,7 +8,7 @@
   h4,
   h5,
   h6 {
-    @apply font-jakarta text-paragraph dark:text-white;
+    @apply font-jakarta text-paragraph;
   }
 
   h1 {
@@ -35,12 +35,12 @@
     @apply text-base font-normal;
   }
   p {
-    @apply font-Inter text-paragraph text-base leading-[1.75] font-normal -tracking-[0.3px] dark:text-white;
+    @apply font-Inter text-paragraph text-base leading-[1.75] font-normal -tracking-[0.3px];
   }
   em {
     @apply not-italic;
   }
   a {
-    @apply font-Inter text-paragraph inline-block text-base leading-[1.75] font-normal -tracking-[0.3px] dark:text-white;
+    @apply font-Inter text-paragraph inline-block text-base leading-[1.75] font-normal -tracking-[0.3px];
   }
 }

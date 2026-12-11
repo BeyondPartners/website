@@ -19,18 +19,14 @@ const DataIntegration = () => {
   const ref3 = useRef(null)
   const controlAnimation3 = useWhileInView(ref3)
   return (
-    <section className="dark:bg-dark-300 container mx-auto my-10 flex items-center justify-center gap-5 lg:my-0">
+    <section className="container mx-auto my-10 flex items-center justify-center gap-5 lg:my-0">
       <motion.div initial="initial" ref={ref} animate={controlAnimation} variants={fadeUpAnimation}>
         <Image
           src={analyticsLight}
           alt="Analytics-hero-light"
-          className="rounded-medium shadow-nav inline-block h-auto w-auto dark:hidden"
+          className="rounded-medium shadow-nav inline-block h-auto w-auto"
         />
-        <Image
-          src={analyticsDark}
-          alt="Analytics-hero-light"
-          className="rounded-medium hidden h-auto w-auto dark:inline-block"
-        />
+        <Image src={analyticsDark} alt="Analytics-hero-light" className="rounded-medium hidden h-auto w-auto" />
       </motion.div>
 
       <div className="flex flex-col gap-y-5">
@@ -38,25 +34,17 @@ const DataIntegration = () => {
           <Image
             src={analyticsLight2}
             alt="Analytics-hero-light2"
-            className="rounded-medium shadow-nav inline-block h-auto w-auto dark:hidden"
+            className="rounded-medium shadow-nav inline-block h-auto w-auto"
           />
-          <Image
-            src={analyticsDark2}
-            alt="Analytics-hero-dark2"
-            className="rounded-medium hidden h-auto w-auto dark:inline-block"
-          />
+          <Image src={analyticsDark2} alt="Analytics-hero-dark2" className="rounded-medium hidden h-auto w-auto" />
         </motion.figure>
         <motion.figure initial="initial" ref={ref3} animate={controlAnimation3} variants={fadeUpAnimation}>
           <Image
             src={analyticsLight3}
             alt="Analytics-hero-light3"
-            className="rounded-medium shadow-nav inline-block h-auto w-auto dark:hidden"
+            className="rounded-medium shadow-nav inline-block h-auto w-auto"
           />
-          <Image
-            src={analyticsDark3}
-            alt="Analytics-hero-dark3"
-            className="rounded-medium hidden h-auto w-auto dark:inline-block"
-          />
+          <Image src={analyticsDark3} alt="Analytics-hero-dark3" className="rounded-medium hidden h-auto w-auto" />
         </motion.figure>
       </div>
     </section>

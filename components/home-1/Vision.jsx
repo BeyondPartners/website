@@ -9,7 +9,7 @@ import VisionAnimation from './VisionAnimation'
 
 const Vision = () => {
   return (
-    <section className="bg-gray dark:bg-dark relative -mt-24 overflow-hidden pt-[300px] pb-150 max-md:-mt-60 max-md:pt-[320px] max-md:pb-20 dark:-mt-24 dark:max-md:-mt-60">
+    <section className="bg-gray relative -mt-24 overflow-hidden pt-[300px] pb-150 max-md:-mt-60 max-md:pt-[320px] max-md:pb-20">
       <div className="absolute top-0 left-0 max-w-[1612px] max-md:hidden">
         <VisionLine1 />
       </div>
@@ -33,23 +33,23 @@ const Vision = () => {
             </p>
             <ul className="mb-14 [&>*:not(:last-child)]:mb-6 max-lg:[&>*:not(:last-child)]:mb-4">
               <li className="flex items-center gap-x-2">
-                <span className="shadow-icon item-center dark:bg-dark-200 relative flex h-7 w-7 justify-center rounded-full bg-white">
-                  <FaCheck className="text-paragraph dark:text-primary absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+                <span className="shadow-icon item-center relative flex h-7 w-7 justify-center rounded-full bg-white">
+                  <FaCheck className="text-paragraph absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
                 </span>
-                <span className="font-jakarta font-medium dark:text-white">Guided Payment Procurement</span>
+                <span className="font-jakarta font-medium">Guided Payment Procurement</span>
               </li>
               <li className="flex items-center gap-x-2">
-                <span className="shadow-icon item-center dark:bg-dark-200 relative flex h-7 w-7 justify-center rounded-full bg-white">
-                  <FaCheck className="text-paragraph dark:text-primary absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+                <span className="shadow-icon item-center relative flex h-7 w-7 justify-center rounded-full bg-white">
+                  <FaCheck className="text-paragraph absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
                 </span>
-                <span className="font-jakarta font-medium dark:text-white">Guided Payment Procurement</span>
+                <span className="font-jakarta font-medium">Guided Payment Procurement</span>
               </li>
               <li className="flex items-center gap-x-2">
-                <span className="shadow-icon item-center dark:bg-dark-200 relative flex h-7 w-7 justify-center rounded-full bg-white">
-                  <FaCheck className="text-paragraph dark:text-primary absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+                <span className="shadow-icon item-center relative flex h-7 w-7 justify-center rounded-full bg-white">
+                  <FaCheck className="text-paragraph absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
                 </span>
 
-                <span className="font-jakarta font-medium dark:text-white">Guided Payment Procurement</span>
+                <span className="font-jakarta font-medium">Guided Payment Procurement</span>
               </li>
             </ul>
             <Link href="/contact" className="btn">

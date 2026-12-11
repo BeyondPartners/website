@@ -47,7 +47,7 @@ const Integration = () => {
     },
   ]
   return (
-    <section className="dark:bg-dark-300 bg-white pt-150 max-md:pb-20">
+    <section className="bg-white pt-150 max-md:pb-20">
       <div className="relative z-10 container">
         <div className="mx-auto mb-10 max-w-[620px] text-center">
           <p className="section-tagline">Top Integration</p>
@@ -88,8 +88,8 @@ const Integration = () => {
           id="integration">
           {sliderItems?.map((items) => (
             <SwiperSlide className="swiper-slide group !flex aspect-square !items-center" key={items.id}>
-              <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-20 origin-center scale-100 rounded-full bg-white p-2.5 transition-transform duration-500 group-[.swiper-slide-active]:scale-150 group-[.swiper-slide-active]:transition-transform group-[.swiper-slide-active]:duration-500">
-                <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+              <div className="shadow-box mx-auto aspect-square w-20 origin-center scale-100 rounded-full bg-white p-2.5 transition-transform duration-500 group-[.swiper-slide-active]:scale-150 group-[.swiper-slide-active]:transition-transform group-[.swiper-slide-active]:duration-500">
+                <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                   <img src={items.image} alt="value image" className="inline-block h-8 w-8" />
                 </div>
               </div>

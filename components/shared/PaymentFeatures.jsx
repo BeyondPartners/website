@@ -1,12 +1,7 @@
 import { cn } from '@/utils/cn'
 import Image from 'next/image'
 
-const PaymentFeatures = ({
-  sectionTag,
-  sectionTitle,
-  features,
-  className = 'bg-white dark:bg-dark-300 pb-150 pt-150',
-}) => {
+const PaymentFeatures = ({ sectionTag, sectionTitle, features, className = 'bg-white pb-150 pt-150' }) => {
   return (
     <section className={cn(className)}>
       <div className="absolute top-25 right-0 left-0 h-full w-full bg-[url('/images/core-gradient.png')] bg-[length:600px_1000px] bg-center bg-no-repeat opacity-70 md:hidden"></div>
@@ -24,19 +19,19 @@ const PaymentFeatures = ({
           </div>
           <div className="grid grid-cols-3 gap-8 max-md:grid-cols-1">
             {features.map((items) => (
-              <div className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5" key={items.id}>
-                <div className="h-full rounded border border-dashed border-gray-100 p-10 text-center max-lg:p-5 dark:border-gray-600">
+              <div className="rounded-medium shadow-box bg-white p-2.5" key={items.id}>
+                <div className="h-full rounded border border-dashed border-gray-100 p-10 text-center max-lg:p-5">
                   <Image
                     src={items.iconLight}
                     alt="payment logo"
-                    className="mb-6 inline-block h-auto w-auto dark:hidden"
+                    className="mb-6 inline-block h-auto w-auto"
                     width={40}
                     height={40}
                   />
                   <Image
                     src={items.iconDark}
                     alt="payment logo"
-                    className="mb-6 hidden h-auto w-auto dark:inline-block"
+                    className="mb-6 hidden h-auto w-auto"
                     width={40}
                     height={40}
                   />

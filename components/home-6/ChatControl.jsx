@@ -23,8 +23,8 @@ const ChatControl = () => {
               ref={ref}
               animate={controlAnimation}
               variants={fadeFromLeftAnimation}>
-              <Image src={chatImage} alt="explore" className="rounded-medium dark:hidden" />
-              <Image src={chatImageDark} alt="explore" className="rounded-medium hidden dark:inline-block" />
+              <Image src={chatImage} alt="explore" className="rounded-medium" />
+              <Image src={chatImageDark} alt="explore" className="rounded-medium hidden" />
             </motion.div>
 
             <motion.div
@@ -33,8 +33,8 @@ const ChatControl = () => {
               ref={ref}
               animate={controlAnimation}
               variants={fadeFromLeftAnimation}>
-              <Image src={chatImageChats} alt="summery" className="dark:hidden" />
-              <Image src={chatImageChatsDark} alt="summery" className="hidden dark:inline-block" />
+              <Image src={chatImageChats} alt="summery" className="" />
+              <Image src={chatImageChatsDark} alt="summery" className="hidden" />
             </motion.div>
           </div>
 

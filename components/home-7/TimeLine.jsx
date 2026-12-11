@@ -63,7 +63,7 @@ export const TimeLineData = [
 
 const TimeLine = () => {
   return (
-    <section className="dark:bg-dark-300 bg-white pb-150">
+    <section className="bg-white pb-150">
       <div className="container">
         <div className="grid grid-cols-12 items-start max-md:gap-y-8 md:gap-8">
           <div className="col-span-12 lg:sticky lg:top-150 lg:col-span-4">

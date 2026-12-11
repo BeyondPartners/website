@@ -22,14 +22,10 @@ const VisionAnimation = () => {
   return (
     <div className="relative max-md:mt-150">
       <motion.div ref={ref1} variants={fadeFromRightAnimation} initial="initial" animate={controlAnimation1}>
-        <Image src={visionImageOneLight} alt="vision image" className="w-[260px] xl:w-[310px] dark:hidden" />
+        <Image src={visionImageOneLight} alt="vision image" className="w-[260px] xl:w-[310px]" />
       </motion.div>
       <motion.div variants={fadeUpAnimation} initial="initial" ref={ref2} animate={controlAnimation2}>
-        <Image
-          src={visionImageOneDark}
-          alt="vision image"
-          className="hidden w-[260px] xl:w-[310px] dark:inline-block"
-        />
+        <Image src={visionImageOneDark} alt="vision image" className="hidden w-[260px] xl:w-[310px]" />
       </motion.div>
       <motion.div
         className="absolute -top-25 left-40 w-[200px] md:-top-12 md:w-[200px] xl:-top-[150px] xl:left-[290px] xl:w-[310px]"
@@ -37,8 +33,8 @@ const VisionAnimation = () => {
         ref={ref3}
         animate={controlAnimation3}
         variants={fadeFromLeftAnimation}>
-        <Image src={visionImage2Light} alt="vision image shape" className="h-full w-full object-contain dark:hidden" />
-        <Image src={visionImage2Dark} alt="vision image shape" className="hidden h-full w-full dark:inline-block" />
+        <Image src={visionImage2Light} alt="vision image shape" className="h-full w-full object-contain" />
+        <Image src={visionImage2Dark} alt="vision image shape" className="hidden h-full w-full" />
       </motion.div>
       <motion.div
         variants={fadeUpAnimation}
@@ -46,12 +42,8 @@ const VisionAnimation = () => {
         ref={ref2}
         animate={controlAnimation2}
         className="absolute bottom-5 left-20 w-[280px] md:bottom-0 md:left-[100px] md:w-[200px] xl:bottom-8 xl:left-150 xl:w-[350px]">
-        <Image src={visionImage3Light} alt="vision image shape" className="h-full w-full dark:hidden" />
-        <Image
-          src={visionImage3Dark}
-          alt="vision image shape"
-          className="top-0 left-0 hidden h-full w-full dark:inline-block"
-        />
+        <Image src={visionImage3Light} alt="vision image shape" className="h-full w-full" />
+        <Image src={visionImage3Dark} alt="vision image shape" className="top-0 left-0 hidden h-full w-full" />
       </motion.div>
     </div>
   )

@@ -13,17 +13,17 @@ const Pagination = ({ paginateFunction }) => {
             onClick={() => {
               goToPreviousPage()
             }}
-            className={`group flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-sm font-medium duration-300 dark:border-gray-600 ${
+            className={`group flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-sm font-medium duration-300 ${
               currentPage === 1 ? 'cursor-not-allowed disabled:opacity-7' : 'hover:bg-primary cursor-pointer'
             }`}
             disabled={currentPage === 1}>
-            <FaArrowLeft className={`${currentPage === 1 ? '' : 'dark:group-hover:text-paragraph'} duration-300`} />
+            <FaArrowLeft className={`${currentPage === 1 ? '' : ''} duration-300`} />
           </button>
         </li>
         {Array.from({ length: totalPage }, (_, index) => (
           <li className={`group ${index + 1 === currentPage && 'page-active'}`} key={index}>
             <button
-              className="hover:bg-primary hover:text-paragraph group-[.page-active]:bg-primary dark:group-[.page-active]:text-paragraph flex h-10 w-10 items-center justify-center rounded-full text-sm font-medium duration-300"
+              className="hover:bg-primary hover:text-paragraph group-[.page-active]:bg-primary flex h-10 w-10 items-center justify-center rounded-full text-sm font-medium duration-300"
               onClick={() => setCurrentPage(index + 1)}>
               {index + 1}
             </button>
@@ -35,13 +35,11 @@ const Pagination = ({ paginateFunction }) => {
             onClick={() => {
               goToNextPage()
             }}
-            className={`group flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-sm font-medium duration-300 dark:border-gray-600 ${
+            className={`group flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-sm font-medium duration-300 ${
               currentPage === totalPage ? 'cursor-not-allowed disabled:opacity-7' : 'hover:bg-primary cursor-pointer'
             }`}
             disabled={currentPage === totalPage}>
-            <FaArrowRight
-              className={`${currentPage === totalPage ? '' : 'dark:group-hover:text-paragraph'} duration-300`}
-            />
+            <FaArrowRight className={`${currentPage === totalPage ? '' : ''} duration-300`} />
           </button>
         </li>
       </ul>

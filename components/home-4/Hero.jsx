@@ -4,9 +4,9 @@ import FadeUpAnimation from '../animations/FadeUpAnimation'
 const Hero = () => {
   return (
     <section
-      className="hero max-mb:pb-[70px] max-mb:pb-[70px] dark:bg-dark-300 relative overflow-hidden pt-[230px] pb-20 max-lg:pt-[160px] max-lg:pb-25"
+      className="hero max-mb:pb-[70px] max-mb:pb-[70px] relative overflow-hidden pt-[230px] pb-20 max-lg:pt-[160px] max-lg:pb-25"
       id="scene">
-      <div className="to{-48.41%} absolute top-0 left-0 h-full max-h-[400px] w-full bg-[linear-gradient(180deg,var(--tw-gradient-stops))] from-[#F3FDD9] from-[-2.27%] to-[#F3FDD9]/10 dark:hidden"></div>
+      <div className="to{-48.41%} absolute top-0 left-0 h-full max-h-[400px] w-full bg-[linear-gradient(180deg,var(--tw-gradient-stops))] from-[#F3FDD9] from-[-2.27%] to-[#F3FDD9]/10"></div>
 
       <div className="absolute top-0 left-1/2 max-w-[1612px] -translate-x-1/2 max-lg:hidden">
         <HeroLightShapeSVG />

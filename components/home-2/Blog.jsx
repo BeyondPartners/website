@@ -7,7 +7,7 @@ const Blog = () => {
   const FinancialBlogItems = blogs.filter((blog) => blog.data.tags === 'Finance')
 
   return (
-    <section className="dark:bg-dark-300 relative bg-white pt-150 max-md:pt-25 max-md:pb-0 lg:pb-[140px]">
+    <section className="relative bg-white pt-150 max-md:pt-25 max-md:pb-0 lg:pb-[140px]">
       <div className="absolute top-25 right-0 left-0 h-full w-full bg-[url('/images/core-gradient.png')] bg-[length:600px_1000px] bg-center bg-no-repeat opacity-70 md:hidden"></div>
       <div className="container">
         <div className="mb-12">
@@ -29,8 +29,8 @@ const Blog = () => {
           </div>
           <div className="grid grid-cols-3 gap-8 max-md:grid-cols-1">
             {FinancialBlogItems.map((blogItems, index) => (
-              <article className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5" key={index}>
-                <div className="rounded border border-dashed border-gray-100 p-6 dark:border-gray-600">
+              <article className="rounded-medium shadow-nav bg-white p-2.5" key={index}>
+                <div className="rounded border border-dashed border-gray-100 p-6">
                   <Link href={`/tags/${blogItems.data.tags}`} className="badge badge-primary">
                     {blogItems.data.tags}
                   </Link>
@@ -41,7 +41,7 @@ const Blog = () => {
                     <p>{blogItems.data.author}</p>
                     <span>
                       <svg xmlns="http://www.w3.org/2000/svg" width="5" height="6" viewBox="0 0 5 6" fill="none">
-                        <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0] dark:fill-[#3B3C39]" />
+                        <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0]" />
                       </svg>
                     </span>
                     <p>{blogItems.data.date}</p>

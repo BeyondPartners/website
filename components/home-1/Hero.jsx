@@ -8,7 +8,7 @@ import HeroContent from './HeroContent'
 const Hero = () => {
   return (
     <section
-      className="hero max-mb:pb-[70px] max-mb:pb-[70px] bg-gray dark:bg-dark relative overflow-hidden pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25"
+      className="hero max-mb:pb-[70px] max-mb:pb-[70px] bg-gray relative overflow-hidden pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25"
       id="scene">
       <div className="absolute top-0 left-1/2 max-w-[1612px] -translate-x-1/2 max-lg:hidden">
         <HeroLine1 />

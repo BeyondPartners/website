@@ -64,8 +64,8 @@ const GetStart = () => {
         <div className="grid grid-cols-12 items-center gap-y-8 md:gap-x-8">
           {aiStartData?.map((items) =>
             items.isFeatured ? (
-              <div className="rounded-medium shadow-nav dark:bg-dark-200 col-span-12 bg-white p-2.5" key={items.id}>
-                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+              <div className="rounded-medium shadow-nav col-span-12 bg-white p-2.5" key={items.id}>
+                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                   <div className="grid grid-cols-12 items-center gap-6">
                     <div className="1xl:pr-20 col-span-12 md:col-span-6">
                       <h3 className="mb-8 leading-8">{items.title}</h3>
@@ -75,10 +75,10 @@ const GetStart = () => {
                       <ul className="">
                         {items.listItem.map((item, index) => (
                           <li
-                            className="mb-5 flex items-center gap-3.5 rounded-lg border border-dashed border-gray-100 p-2.5 last:mb-0 dark:border-gray-600"
+                            className="mb-5 flex items-center gap-3.5 rounded-lg border border-dashed border-gray-100 p-2.5 last:mb-0"
                             key={index}>
-                            <div className="bg-primary-100 dark:bg-dark-300 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded">
-                              <FaCheck className="text-primary dark:text-primary" />
+                            <div className="bg-primary-100 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded">
+                              <FaCheck className="text-primary" />
                             </div>
 
                             <p>{item.itemName}</p>
@@ -90,10 +90,8 @@ const GetStart = () => {
                 </div>
               </div>
             ) : (
-              <div
-                className="rounded-medium shadow-nav dark:bg-dark-200 col-span-12 bg-white p-2.5 sm:col-span-6"
-                key={items.id}>
-                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+              <div className="rounded-medium shadow-nav col-span-12 bg-white p-2.5 sm:col-span-6" key={items.id}>
+                <div className="rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                   <div className="mb-6 text-center">
                     <h3 className="mb-2.5 leading-8">{items.title}</h3>
                     <p className="mb-6">{items.description}</p>
@@ -104,14 +102,14 @@ const GetStart = () => {
                       alt="image"
                       width={450}
                       height={350}
-                      className="inline-block w-full rounded-lg dark:hidden"
+                      className="inline-block w-full rounded-lg"
                     />
                     <Image
                       src={items.imgDark}
                       alt="image"
                       width={450}
                       height={350}
-                      className="hidden w-full rounded-lg dark:inline-block"
+                      className="hidden w-full rounded-lg"
                     />
                   </div>
                 </div>

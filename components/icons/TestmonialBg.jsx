@@ -18,7 +18,7 @@ const TestmonialBg = () => {
             transform="matrix(-1 0 0 1 1103 176.68)"
             fill=""
             fillOpacity="0.3"
-            className="fill-primary-200 dark:fill-primary-200"
+            className="fill-primary-200"
           />
         </g>
       </g>
@@ -39,7 +39,7 @@ const TestmonialBg = () => {
           <feGaussianBlur stdDeviation="145" result="effect1_foregroundBlur_1098_5051" />
         </filter>
         <clipPath id="clip0_1098_5051">
-          <rect width="1204" height="779" fill="" className="fill-white dark:fill-white" />
+          <rect width="1204" height="779" fill="" className="fill-white" />
         </clipPath>
         <image
           id="image0_1098_5051"

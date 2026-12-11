@@ -15,8 +15,8 @@ const VisionLine3 = () => {
           x2="223.977"
           y2="652.5"
           gradientUnits="userSpaceOnUse">
-          <stop stopColor="" className="stop-color dark:stop-color-dark" />
-          <stop offset="0.68741" stopColor="" stopOpacity="0" className="stop-color dark:stop-color-dark" />
+          <stop stopColor="" className="stop-color" />
+          <stop offset="0.68741" stopColor="" stopOpacity="0" className="stop-color" />
         </linearGradient>
       </defs>
     </svg>

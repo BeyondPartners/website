@@ -45,23 +45,11 @@ const Solution = () => {
             </div>
             <div className="grid grid-cols-3 gap-8 max-lg:grid-cols-2 max-sm:grid-cols-1">
               {SolutionData.map((items) => (
-                <div className="dark:bg-dark-200 rounded-medium shadow-nav relative bg-white p-2.5" key={items.id}>
-                  <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+                <div className="rounded-medium shadow-nav relative bg-white p-2.5" key={items.id}>
+                  <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                     <figure>
-                      <Image
-                        src={items.iconLight}
-                        alt="image"
-                        width={40}
-                        height={40}
-                        className="mb-6 inline-block dark:hidden"
-                      />
-                      <img
-                        src={items.iconDark}
-                        alt="image"
-                        width={40}
-                        height={40}
-                        className="mb-6 hidden dark:inline-block"
-                      />
+                      <Image src={items.iconLight} alt="image" width={40} height={40} className="mb-6 inline-block" />
+                      <img src={items.iconDark} alt="image" width={40} height={40} className="mb-6 hidden" />
                     </figure>
 
                     <div className="space-y-2 max-sm:mt-2">

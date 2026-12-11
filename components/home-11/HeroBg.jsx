@@ -318,42 +318,42 @@ const HeroBg = () => {
         <path
           id="curve-path-1"
           d="M409.5 0V688.857C409.5 739.32 387.08 787.176 348.307 819.475L210.193 934.525C171.42 966.824 149 1014.68 149 1065.14V1436"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-2"
           d="M984 0V688.857C984 739.32 1006.42 787.176 1045.19 819.475L1183.31 934.525C1222.08 966.824 1244.5 1014.68 1244.5 1065.14V1436"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-3"
           d="M301.5 0V647.386C301.5 696.681 280.102 743.549 242.854 775.839L59.6455 934.661C22.3976 966.951 1 1013.82 1 1063.11V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-4"
           d="M1090.5 0V647.386C1090.5 696.681 1111.9 743.549 1149.15 775.839L1332.35 934.661C1369.6 966.951 1391 1013.82 1391 1063.11V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-5"
           d="M517.5 0V704.584C517.5 749.67 499.589 792.911 467.708 824.792L356.792 935.708C324.911 967.589 307 1010.83 307 1055.92V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-6"
           d="M876 0V704.584C876 749.67 893.911 792.911 925.792 824.792L1036.71 935.708C1068.59 967.589 1086.5 1010.83 1086.5 1055.92V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-7"
           d="M625.5 0V679.422C625.5 709.28 617.636 738.611 602.7 764.465L497.8 946.035C482.864 971.889 475 1001.22 475 1031.08V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
         <path
           id="curve-path-8"
           d="M768 0V679.422C768 709.28 775.864 738.611 790.8 764.465L895.7 946.035C910.636 971.889 918.5 1001.22 918.5 1031.08V1469.5"
-          className="stroke-stroke-1 dark:stroke-stroke-2"
+          className="stroke-stroke-1"
         />
 
         <rect id="rect-1-1" width="1" height="1" />

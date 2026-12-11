@@ -10,7 +10,7 @@ const Hero = () => {
   return (
     <section className="relative mt-3 max-md:overflow-hidden" aria-label="Mortgage Solutions Hero" id="scene">
       <div className="mx-auto max-w-[1600px]">
-        <div className="md:rounded-t-medium mb-16 bg-[url('/images/home-9/hero-bg.svg')] bg-cover bg-no-repeat md:mb-25 dark:bg-[url('/images/home-9/hero-bg-dark.svg')]">
+        <div className="md:rounded-t-medium mb-16 bg-[url('/images/home-9/hero-bg.svg')] bg-cover bg-no-repeat md:mb-25">
           <div className="container">
             <FadeUpAnimation className="pt-[140px] pb-[50px] text-center max-lg:pb-20 sm:pt-[170px] md:pb-20 lg:pt-44 lg:pb-25">
               <h1 className="mx-auto mb-4 max-w-[976px] md:w-full">
@@ -23,11 +23,11 @@ const Hero = () => {
 
               <div className="hero-form relative z-20 mx-auto flex w-[90%] items-center justify-center md:w-auto">
                 <form>
-                  <div className="dark:bg-dark-200 focus-within:border-primary dark:focus-within:border-primary grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 transition-all duration-300 sm:pl-5 dark:border-[#31332F]">
+                  <div className="focus-within:border-primary grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 transition-all duration-300 sm:pl-5">
                     <input
                       type="text"
                       placeholder="Enter your email"
-                      className="xs:col-span-8 placeholder:text-light text-light col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] outline-hidden focus:outline-hidden dark:placeholder:text-[#A1A49D]"
+                      className="xs:col-span-8 placeholder:text-light text-light col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] outline-hidden focus:outline-hidden"
                     />
                     <button className="btn xs:col-span-4 col-span-4 max-lg:px-3! max-lg:text-sm!">Get Started</button>
                   </div>
@@ -47,24 +47,12 @@ const Hero = () => {
                   <Image
                     src={PaymentImage}
                     alt="hero Image"
-                    className="rounded-medium shadow-nav inline-block w-full dark:hidden"
+                    className="rounded-medium shadow-nav inline-block w-full"
                   />
-                  <Image
-                    src={PaymentImageDark}
-                    alt="hero Image"
-                    className="rounded-medium shadow-nav hidden w-full dark:inline-block"
-                  />
+                  <Image src={PaymentImageDark} alt="hero Image" className="rounded-medium shadow-nav hidden w-full" />
                   <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 max-lg:w-4/5 max-md:w-[285px] lg:aspect-video lg:w-[285px]">
-                    <Image
-                      src={PaymentImageDevice}
-                      alt="hero Image"
-                      className="rounded-t-medium inline-block w-full dark:hidden"
-                    />
-                    <Image
-                      src={PaymentImageDeviceDark}
-                      alt="hero Image"
-                      className="rounded-t-medium hidden w-full dark:inline-block"
-                    />
+                    <Image src={PaymentImageDevice} alt="hero Image" className="rounded-t-medium inline-block w-full" />
+                    <Image src={PaymentImageDeviceDark} alt="hero Image" className="rounded-t-medium hidden w-full" />
                   </div>
                 </div>
               </div>

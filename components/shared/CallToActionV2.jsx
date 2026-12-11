@@ -14,7 +14,7 @@ const CallToActionV2 = () => {
             xmlns="http://www.w3.org/2000/svg"
             className="">
             <g filter="url(#filter0_d_1098_5159)">
-              <rect x="50" y="45" width="1288" height="480" rx="20" fill="" className="dark:fill-dark fill-white" />
+              <rect x="50" y="45" width="1288" height="480" rx="20" fill="" className="fill-white" />
             </g>
             <mask
               id="mask0_1098_5159"
@@ -24,7 +24,7 @@ const CallToActionV2 = () => {
               y="45"
               width="1288"
               height="480">
-              <rect x="50" y="45" width="1288" height="480" rx="20" fill="" className="fill-white dark:fill-white" />
+              <rect x="50" y="45" width="1288" height="480" rx="20" fill="" className="fill-white" />
             </mask>
             <g mask="url(#mask0_1098_5159)">
               <path
@@ -35,15 +35,7 @@ const CallToActionV2 = () => {
                 strokeMiterlimit="10"
               />
               <g filter="url(#filter1_f_1098_5159)">
-                <ellipse
-                  cx="694"
-                  cy="195"
-                  rx="501"
-                  ry="221"
-                  fill=""
-                  fillOpacity="0.1"
-                  className="fill-primary-200 dark:fill-primary-200"
-                />
+                <ellipse cx="694" cy="195" rx="501" ry="221" fill="" fillOpacity="0.1" className="fill-primary-200" />
               </g>
             </g>
             <defs>
@@ -88,8 +80,8 @@ const CallToActionV2 = () => {
                 x2="726.55"
                 y2="103.001"
                 gradientUnits="userSpaceOnUse">
-                <stop stopColor="" className="stop-color dark:stop-color-dark" />
-                <stop offset="0.694321" stopColor="" stopOpacity="0" className="stop-color dark:stop-color-dark" />
+                <stop stopColor="" className="stop-color" />
+                <stop offset="0.694321" stopColor="" stopOpacity="0" className="stop-color" />
               </linearGradient>
             </defs>
           </svg>
@@ -117,7 +109,7 @@ const CallToActionV2 = () => {
                 <path
                   d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                   stroke=""
-                  className="stroke-paragraph dark:stroke-primary"
+                  className="stroke-paragraph"
                   strokeWidth="1.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -136,7 +128,7 @@ const CallToActionV2 = () => {
                 <path
                   d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                   stroke=""
-                  className="stroke-paragraph dark:stroke-primary"
+                  className="stroke-paragraph"
                   strokeWidth="1.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -155,7 +147,7 @@ const CallToActionV2 = () => {
                 <path
                   d="M14.125 7.75L8.62497 13L5.875 10.375M19 10C19 14.9706 14.9706 19 10 19C5.02944 19 1 14.9706 1 10C1 5.02944 5.02944 1 10 1C14.9706 1 19 5.02944 19 10Z"
                   stroke=""
-                  className="stroke-paragraph dark:stroke-primary"
+                  className="stroke-paragraph"
                   strokeWidth="1.5"
                   strokeLinecap="round"
                   strokeLinejoin="round"

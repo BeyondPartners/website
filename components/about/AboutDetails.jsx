@@ -26,7 +26,7 @@ const AboutDetails = () => {
         </div>
         <div className="mb-[160px] grid grid-cols-3 items-center gap-10 max-md:mb-25 max-md:grid-cols-1">
           {AboutImages.map((items) => (
-            <div className="rounded-medium shadow-box dark:bg-dark-200 overflow-hidden bg-white p-2.5" key={items.id}>
+            <div className="rounded-medium shadow-box overflow-hidden bg-white p-2.5" key={items.id}>
               <Image src={items.image} alt="about images" className="h-auto w-full rounded" width={383} height={494} />
             </div>
           ))}

@@ -56,50 +56,26 @@ const RubustFeature = () => {
                 <div className="bg-primary-200/25 max-1xl:h-[335px] max-1xl:w-[335px] 1xl:h-[442px] 1xl:w-[442px] -ml-[170px] rounded-full blur-[145px] max-md:ml-0"></div>
                 <div className="bg-primary-200/20 max-1xl:h-[335px] max-1xl:w-[335px] 1xl:h-[442px] 1xl:w-[442px] -ml-[170px] rounded-full blur-[145px] max-md:ml-0"></div>
               </div>
-              <div className="relative flex flex-col [&>*:not(:last-child)]:after:absolute [&>*:not(:last-child)]:after:bottom-0 [&>*:not(:last-child)]:after:h-0.5 [&>*:not(:last-child)]:after:w-full [&>*:not(:last-child)]:after:overflow-hidden [&>*:not(:last-child)]:after:content-[url('/images/home-8-img/seperator.png')] max-lg:[&>*:not(:last-child)]:after:hidden dark:[&>*:not(:last-child)]:after:content-[url('/images/home-8-img/seperator-dark.png')]">
-                <div className="relative grid grid-cols-2 max-lg:grid-cols-1 [&>*:nth-child(2n+1)]:before:absolute [&>*:nth-child(2n+1)]:before:top-1/2 [&>*:nth-child(2n+1)]:before:left-0 [&>*:nth-child(2n+1)]:before:h-full [&>*:nth-child(2n+1)]:before:w-[1px] [&>*:nth-child(2n+1)]:before:-translate-y-1/2 [&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(2n+1)]:before:hidden dark:[&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right-dark.svg')]">
+              <div className="relative flex flex-col [&>*:not(:last-child)]:after:absolute [&>*:not(:last-child)]:after:bottom-0 [&>*:not(:last-child)]:after:h-0.5 [&>*:not(:last-child)]:after:w-full [&>*:not(:last-child)]:after:overflow-hidden [&>*:not(:last-child)]:after:content-[url('/images/home-8-img/seperator.png')] max-lg:[&>*:not(:last-child)]:after:hidden">
+                <div className="relative grid grid-cols-2 max-lg:grid-cols-1 [&>*:nth-child(2n+1)]:before:absolute [&>*:nth-child(2n+1)]:before:top-1/2 [&>*:nth-child(2n+1)]:before:left-0 [&>*:nth-child(2n+1)]:before:h-full [&>*:nth-child(2n+1)]:before:w-[1px] [&>*:nth-child(2n+1)]:before:-translate-y-1/2 [&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(2n+1)]:before:hidden">
                   {RobustFeaturesData.slice(0, 2).map((items) => (
                     <div
-                      className="] group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:left-1/2 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:-translate-x-1/2 max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')] dark:max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile-dark.svg')] lg:dark:after:content-[url('/images/payment/coreborder-right-dark.svg')]"
+                      className="] group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:left-1/2 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:-translate-x-1/2 max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')]"
                       key={items.id}>
-                      <Image
-                        src={items.iconLight}
-                        alt="ai logo"
-                        width={40}
-                        height={40}
-                        className="mb-6 inline-block dark:hidden"
-                      />
-                      <Image
-                        src={items.iconDark}
-                        alt="ai logo"
-                        width={40}
-                        height={40}
-                        className="mb-6 hidden dark:inline-block"
-                      />
+                      <Image src={items.iconLight} alt="ai logo" width={40} height={40} className="mb-6 inline-block" />
+                      <Image src={items.iconDark} alt="ai logo" width={40} height={40} className="mb-6 hidden" />
                       <h3 className="relative mb-2.5">{items.title}</h3>
                       <p>{items.desc}</p>
                     </div>
                   ))}
                 </div>
-                <div className="relative grid grid-cols-2 max-lg:grid-cols-1 [&>*:nth-child(2n+1)]:before:absolute [&>*:nth-child(2n+1)]:before:top-1/2 [&>*:nth-child(2n+1)]:before:left-0 [&>*:nth-child(2n+1)]:before:h-full [&>*:nth-child(2n+1)]:before:w-[1px] [&>*:nth-child(2n+1)]:before:-translate-y-1/2 [&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(2n+1)]:before:hidden dark:[&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right-dark.svg')]">
+                <div className="relative grid grid-cols-2 max-lg:grid-cols-1 [&>*:nth-child(2n+1)]:before:absolute [&>*:nth-child(2n+1)]:before:top-1/2 [&>*:nth-child(2n+1)]:before:left-0 [&>*:nth-child(2n+1)]:before:h-full [&>*:nth-child(2n+1)]:before:w-[1px] [&>*:nth-child(2n+1)]:before:-translate-y-1/2 [&>*:nth-child(2n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(2n+1)]:before:hidden">
                   {RobustFeaturesData.slice(2, 4).map((items) => (
                     <div
-                      className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:left-1/2 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:-translate-x-1/2 max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')] dark:max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile-dark.svg')] lg:dark:after:content-[url('/images/payment/coreborder-right-dark.svg')]"
+                      className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:left-1/2 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:-translate-x-1/2 max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')]"
                       key={items.id}>
-                      <Image
-                        src={items.iconLight}
-                        alt="ai logo"
-                        width={40}
-                        height={40}
-                        className="mb-6 inline-block dark:hidden"
-                      />
-                      <Image
-                        src={items.iconDark}
-                        alt="ai logo"
-                        width={40}
-                        height={40}
-                        className="mb-6 hidden dark:inline-block"
-                      />
+                      <Image src={items.iconLight} alt="ai logo" width={40} height={40} className="mb-6 inline-block" />
+                      <Image src={items.iconDark} alt="ai logo" width={40} height={40} className="mb-6 hidden" />
                       <h3 className="relative mb-2.5">{items.title}</h3>
                       <p>{items.desc}</p>
                     </div>

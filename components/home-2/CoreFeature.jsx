@@ -61,23 +61,23 @@ const CoreFeature = () => {
             <div className="bg-primary-200/20 max-1xl:h-[335px] max-1xl:w-[335px] 1xl:h-[442px] 1xl:w-[442px] -ml-[170px] rounded-full blur-[145px] max-md:ml-0"></div>
           </div>
 
-          <div className="relative flex flex-col [&>*:not(:last-child)]:after:absolute [&>*:not(:last-child)]:after:bottom-0 [&>*:not(:last-child)]:after:h-0.5 [&>*:not(:last-child)]:after:w-full [&>*:not(:last-child)]:after:overflow-hidden [&>*:not(:last-child)]:after:content-[url('/images/payment/seperator.png')] max-md:[&>*:not(:last-child)]:after:hidden dark:[&>*:not(:last-child)]:after:content-[url('/images/payment/seperator-dark.png')]">
-            <div className="relative grid grid-cols-3 max-lg:grid-cols-1 [&>*:nth-child(3n+1)]:before:absolute [&>*:nth-child(3n+1)]:before:top-1/2 [&>*:nth-child(3n+1)]:before:left-0 [&>*:nth-child(3n+1)]:before:h-full [&>*:nth-child(3n+1)]:before:w-[1px] [&>*:nth-child(3n+1)]:before:-translate-y-1/2 [&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(3n+1)]:before:hidden dark:[&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right-dark.svg')]">
+          <div className="relative flex flex-col [&>*:not(:last-child)]:after:absolute [&>*:not(:last-child)]:after:bottom-0 [&>*:not(:last-child)]:after:h-0.5 [&>*:not(:last-child)]:after:w-full [&>*:not(:last-child)]:after:overflow-hidden [&>*:not(:last-child)]:after:content-[url('/images/payment/seperator.png')] max-md:[&>*:not(:last-child)]:after:hidden">
+            <div className="relative grid grid-cols-3 max-lg:grid-cols-1 [&>*:nth-child(3n+1)]:before:absolute [&>*:nth-child(3n+1)]:before:top-1/2 [&>*:nth-child(3n+1)]:before:left-0 [&>*:nth-child(3n+1)]:before:h-full [&>*:nth-child(3n+1)]:before:w-[1px] [&>*:nth-child(3n+1)]:before:-translate-y-1/2 [&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(3n+1)]:before:hidden">
               {CoreFeatures.slice(0, 3).map((items) => (
                 <div
-                  className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')] dark:max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile-dark.svg')] lg:dark:after:content-[url('/images/payment/coreborder-right-dark.svg')]"
+                  className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')]"
                   key={items.id}>
                   <Image
                     src={items.iconLight}
                     alt="payment logo"
-                    className="mb-6 inline-block h-auto w-auto dark:hidden"
+                    className="mb-6 inline-block h-auto w-auto"
                     width={40}
                     height={40}
                   />
                   <Image
                     src={items.iconDark}
                     alt="payment logo"
-                    className="mb-6 hidden h-auto w-auto dark:inline-block"
+                    className="mb-6 hidden h-auto w-auto"
                     width={40}
                     height={40}
                   />
@@ -88,22 +88,22 @@ const CoreFeature = () => {
                 </div>
               ))}
             </div>
-            <div className="relative grid grid-cols-3 max-lg:grid-cols-1 [&>*:nth-child(3n+1)]:before:absolute [&>*:nth-child(3n+1)]:before:top-1/2 [&>*:nth-child(3n+1)]:before:left-0 [&>*:nth-child(3n+1)]:before:h-full [&>*:nth-child(3n+1)]:before:w-[1px] [&>*:nth-child(3n+1)]:before:-translate-y-1/2 [&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(3n+1)]:before:hidden dark:[&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right-dark.svg')]">
+            <div className="relative grid grid-cols-3 max-lg:grid-cols-1 [&>*:nth-child(3n+1)]:before:absolute [&>*:nth-child(3n+1)]:before:top-1/2 [&>*:nth-child(3n+1)]:before:left-0 [&>*:nth-child(3n+1)]:before:h-full [&>*:nth-child(3n+1)]:before:w-[1px] [&>*:nth-child(3n+1)]:before:-translate-y-1/2 [&>*:nth-child(3n+1)]:before:content-[url('/images/payment/coreborder-right.svg')] max-lg:[&>*:nth-child(3n+1)]:before:hidden">
               {CoreFeatures.slice(3, 6).map((items) => (
                 <div
-                  className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')] dark:max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile-dark.svg')] lg:dark:after:content-[url('/images/payment/coreborder-right-dark.svg')]"
+                  className="group relative px-0 py-12 after:absolute after:overflow-hidden max-lg:top-auto max-lg:after:bottom-0 max-lg:after:h-[1px] max-lg:after:w-full max-lg:after:content-[url('/images/payment/coreborder-bottom-mobile.svg')] lg:px-12 lg:after:top-1/2 lg:after:right-0 lg:after:h-full lg:after:w-[1px] lg:after:-translate-y-1/2 lg:after:content-[url('/images/payment/coreborder-right.svg')]"
                   key={items.id}>
                   <Image
                     src={items.iconLight}
                     alt="payment logo"
-                    className="mb-6 inline-block h-auto w-auto dark:hidden"
+                    className="mb-6 inline-block h-auto w-auto"
                     width={40}
                     height={40}
                   />
                   <Image
                     src={items.iconDark}
                     alt="payment logo"
-                    className="mb-6 hidden h-auto w-auto dark:inline-block"
+                    className="mb-6 hidden h-auto w-auto"
                     width={40}
                     height={40}
                   />

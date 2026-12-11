@@ -43,20 +43,14 @@ const Process = () => {
             {ProcessData.map((items, i) => (
               <FadeUpOneByOneAnimation
                 i={i}
-                className="dark:bg-dark-200 rounded-medium shadow-nav max-w-[408px] flex-1 bg-white p-2.5"
+                className="rounded-medium shadow-nav max-w-[408px] flex-1 bg-white p-2.5"
                 key={items.id}>
-                <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
+                <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
                   <div className="mb-5 flex items-center justify-between sm:mb-8">
-                    <span className="tagline-2 dark:text-white">Step {items.id}</span>
+                    <span className="tagline-2">Step {items.id}</span>
                     <figure>
-                      <Image src={items.iconLight} alt="image" width={40} height={40} className="dark:hidden" />
-                      <Image
-                        src={items.iconDark}
-                        alt="image"
-                        width={40}
-                        height={40}
-                        className="hidden dark:inline-block"
-                      />
+                      <Image src={items.iconLight} alt="image" width={40} height={40} className="" />
+                      <Image src={items.iconDark} alt="image" width={40} height={40} className="hidden" />
                     </figure>
                   </div>
                   <h3 className="mb-2">{items.title}</h3>

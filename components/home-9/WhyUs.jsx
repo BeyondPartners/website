@@ -52,8 +52,8 @@ const WhyUs = () => {
   return (
     <section className="py-20 md:py-[90px] lg:py-[100px]" aria-label="Why choose Aplio">
       <div className="container">
-        <div className="dark:bg-dark-200 rounded-medium shadow-nav relative bg-white p-2.5">
-          <div className="rounded border border-dashed border-gray-100 px-10 pt-10 pb-0 max-lg:px-5 max-lg:pt-5 dark:border-gray-600">
+        <div className="rounded-medium shadow-nav relative bg-white p-2.5">
+          <div className="rounded border border-dashed border-gray-100 px-10 pt-10 pb-0 max-lg:px-5 max-lg:pt-5">
             <div className="space-y-[70px]">
               <FadeUpAnimation className="space-y-[20px] text-center md:text-left">
                 <p className="section-tagline">Why choose Aplio?</p>
@@ -68,20 +68,8 @@ const WhyUs = () => {
                   {WhyUsData.slice(0, 3).map((items) => (
                     <FadeUpOneByOneAnimation className="w-full space-y-3 md:max-w-[300px]" key={items.id}>
                       <figure>
-                        <Image
-                          src={items.iconLight}
-                          width={40}
-                          height={40}
-                          alt="image"
-                          className="inline-block dark:hidden"
-                        />
-                        <Image
-                          src={items.iconDark}
-                          width={40}
-                          height={40}
-                          alt="image"
-                          className="hidden dark:inline-block"
-                        />
+                        <Image src={items.iconLight} width={40} height={40} alt="image" className="inline-block" />
+                        <Image src={items.iconDark} width={40} height={40} alt="image" className="hidden" />
                       </figure>
 
                       <div>
@@ -106,20 +94,8 @@ const WhyUs = () => {
                   {WhyUsData.slice(3, 6).map((items) => (
                     <FadeUpOneByOneAnimation className="w-full space-y-3 md:max-w-[300px]" key={items.id}>
                       <figure>
-                        <Image
-                          src={items.iconLight}
-                          width={40}
-                          height={40}
-                          alt="image"
-                          className="inline-block dark:hidden"
-                        />
-                        <Image
-                          src={items.iconDark}
-                          width={40}
-                          height={40}
-                          alt="image"
-                          className="hidden dark:inline-block"
-                        />
+                        <Image src={items.iconLight} width={40} height={40} alt="image" className="inline-block" />
+                        <Image src={items.iconDark} width={40} height={40} alt="image" className="hidden" />
                       </figure>
 
                       <div>

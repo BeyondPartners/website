@@ -8,14 +8,14 @@ import FeatureThreeAnimation from './FeatureThreeAnimation'
 
 const FeatureThree = () => {
   return (
-    <section className="dark:bg-dark-300 relative overflow-hidden bg-white pt-[160px] pb-150 max-lg:pt-20 max-lg:pb-150 lg:pb-15">
+    <section className="relative overflow-hidden bg-white pt-[160px] pb-150 max-lg:pt-20 max-lg:pb-150 lg:pb-15">
       <div className="container">
         <div className="1xl:gap-x-24 grid grid-cols-2 items-center gap-10 max-md:grid-cols-1">
           <div className="max-md:order-2">
             <div className="relative pt-150 lg:px-150 lg:py-150">
               <div className="relative mx-auto aspect-video w-[250px] lg:w-[300px]">
-                <Image src={solutionImage} alt="vision image" className="dark:hidden" />
-                <Image src={solutionImageDark} alt="vision image" className="hidden dark:inline-block" />
+                <Image src={solutionImage} alt="vision image" className="" />
+                <Image src={solutionImageDark} alt="vision image" className="hidden" />
                 <FeatureThreeAnimation />
               </div>
             </div>
@@ -29,16 +29,16 @@ const FeatureThree = () => {
             </p>
             <ul className="mb-14 flex max-lg:mb-6 max-md:flex-col max-md:gap-y-5 lg:items-center lg:[&>*:not(:last-child)]:mr-10">
               <li className="relative flex items-center gap-x-2">
-                <FaCheck className="text-paragraph dark:text-primary" />
-                <span className="font-jakarta font-medium dark:text-white">Top Rental platform</span>
+                <FaCheck className="text-paragraph" />
+                <span className="font-jakarta font-medium">Top Rental platform</span>
               </li>
               <li className="relative flex items-center gap-x-2">
-                <FaCheck className="text-paragraph dark:text-primary" />
-                <span className="font-jakarta font-medium dark:text-white">AI Lead scoring</span>
+                <FaCheck className="text-paragraph" />
+                <span className="font-jakarta font-medium">AI Lead scoring</span>
               </li>
               <li className="relative flex items-center gap-x-2">
-                <FaCheck className="text-paragraph dark:text-primary" />
-                <span className="font-jakarta font-medium dark:text-white">Performance reports</span>
+                <FaCheck className="text-paragraph" />
+                <span className="font-jakarta font-medium">Performance reports</span>
               </li>
             </ul>
             <Link href="/contact" className="btn-outline">

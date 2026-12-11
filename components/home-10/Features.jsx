@@ -52,23 +52,23 @@ const Features = () => {
           {FeaturesData.map((items, i) => (
             <FadeUpOneByOneAnimation
               i={i}
-              className="dark:bg-dark-200 rounded-medium shadow-nav col-span-12 w-full bg-white p-2.5 sm:w-[calc(50%-20px)] lg:w-[calc(33.33%-20px)]"
+              className="rounded-medium shadow-nav col-span-12 w-full bg-white p-2.5 sm:w-[calc(50%-20px)] lg:w-[calc(33.33%-20px)]"
               key={items.id}>
-              <div className="h-full rounded border border-dashed border-gray-100 p-5 max-lg:p-5 dark:border-gray-600">
+              <div className="h-full rounded border border-dashed border-gray-100 p-5 max-lg:p-5">
                 <figure className="mb-3">
                   <Image
                     src={items.imageLight}
                     alt="Transactional email API UI"
                     width={480}
                     height={222}
-                    className="inline-block w-full rounded-lg max-lg:h-full dark:hidden"
+                    className="inline-block w-full rounded-lg max-lg:h-full"
                   />
                   <Image
                     src={items.imageDark}
                     alt="Transactional email API UI"
                     width={480}
                     height={222}
-                    className="hidden w-full rounded-lg max-lg:h-full dark:inline-block"
+                    className="hidden w-full rounded-lg max-lg:h-full"
                   />
                 </figure>
 

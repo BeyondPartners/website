@@ -5,8 +5,8 @@ import ReactMarkdown from 'react-markdown'
 
 const BlogItems = ({ slug, blogData, content, column }) => {
   return column ? (
-    <article className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5">
-      <div className="rounded border border-dashed border-gray-100 p-6 max-md:px-4 dark:border-gray-600">
+    <article className="rounded-medium shadow-nav bg-white p-2.5">
+      <div className="rounded border border-dashed border-gray-100 p-6 max-md:px-4">
         <div className="grid grid-cols-2 items-center gap-12 max-lg:grid-cols-1">
           <div className="w-ful mb-6 h-full">
             <Image
@@ -28,7 +28,7 @@ const BlogItems = ({ slug, blogData, content, column }) => {
               <p>{blogData.author}</p>
               <span>
                 <svg xmlns="http://www.w3.org/2000/svg" width="5" height="6" viewBox="0 0 5 6" fill="none">
-                  <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0] dark:fill-[#3B3C39]" />
+                  <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0]" />
                 </svg>
               </span>
               <p>{blogData.date}</p>
@@ -39,8 +39,8 @@ const BlogItems = ({ slug, blogData, content, column }) => {
       </div>
     </article>
   ) : (
-    <article className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5">
-      <div className="rounded border border-dashed border-gray-100 p-6 max-md:p-4 dark:border-gray-600">
+    <article className="rounded-medium shadow-nav bg-white p-2.5">
+      <div className="rounded border border-dashed border-gray-100 p-6 max-md:p-4">
         <Image
           src={blogData.thumbnail}
           alt="service logo"
@@ -59,7 +59,7 @@ const BlogItems = ({ slug, blogData, content, column }) => {
             <p>{blogData.author}</p>
             <span>
               <svg xmlns="http://www.w3.org/2000/svg" width="5" height="6" viewBox="0 0 5 6" fill="none">
-                <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0] dark:fill-[#3B3C39]" />
+                <circle cx="2.5" cy="3" r="2.5" fill="" className="fill-[#D8DBD0]" />
               </svg>
             </span>
             <p>{blogData.date}</p>

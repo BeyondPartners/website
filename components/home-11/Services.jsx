@@ -49,24 +49,12 @@ const Services = () => {
           <div className="grid grid-cols-12 gap-y-6 md:gap-8">
             {ServicesData.map((items, i) => (
               <FadeUpOneByOneAnimation i={i} className="col-span-12 md:col-span-6 lg:col-span-4" key={items.id}>
-                <div className="dark:bg-dark-200 rounded-medium shadow-nav relative scale-100 bg-white p-2.5 text-center transition-transform duration-500 ease-in-out hover:-translate-y-2 hover:scale-105">
-                  <div className="space-y-4 rounded border border-dashed border-gray-100 p-10 max-lg:p-5 sm:space-y-6 dark:border-gray-600">
+                <div className="rounded-medium shadow-nav relative scale-100 bg-white p-2.5 text-center transition-transform duration-500 ease-in-out hover:-translate-y-2 hover:scale-105">
+                  <div className="space-y-4 rounded border border-dashed border-gray-100 p-10 max-lg:p-5 sm:space-y-6">
                     <div className="mx-auto w-fit">
                       <figure>
-                        <Image
-                          src={items.iconLight}
-                          alt="image"
-                          width={40}
-                          height={40}
-                          className="mb-6 inline-block dark:hidden"
-                        />
-                        <Image
-                          src={items.iconDark}
-                          alt="image"
-                          width={40}
-                          height={40}
-                          className="mb-6 hidden dark:block"
-                        />
+                        <Image src={items.iconLight} alt="image" width={40} height={40} className="mb-6 inline-block" />
+                        <Image src={items.iconDark} alt="image" width={40} height={40} className="mb-6 hidden" />
                       </figure>
                     </div>
                     <div className="space-y-2">

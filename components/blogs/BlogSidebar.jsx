@@ -34,8 +34,8 @@ const BlogSidebar = ({ blogSidebarData, setActive, search, setSearch }) => {
 
   return (
     <div className="self-start max-lg:col-span-5 max-md:order-1 max-md:col-span-full lg:col-span-4">
-      <div className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5">
-        <div className="dark:bg-dark-200 rounded border border-dashed border-gray-100 bg-white px-8 py-12 max-md:px-4 dark:border-gray-600">
+      <div className="rounded-medium shadow-nav bg-white p-2.5">
+        <div className="rounded border border-dashed border-gray-100 bg-white px-8 py-12 max-md:px-4">
           <div className="mb-12">
             <h3 className="mb-8">Search</h3>
             <label className="relative block">
@@ -47,12 +47,12 @@ const BlogSidebar = ({ blogSidebarData, setActive, search, setSearch }) => {
                     clipRule="evenodd"
                     d="M9.11278 0C14.1369 0 18.2245 4.08758 18.2245 9.11278C18.2245 11.2861 17.4592 13.5472 16.1845 14.8512L20 18.6667L18.6667 20L14.8512 16.1856C13.5667 17.4603 11.2861 18.2245 9.11278 18.2245C4.08758 18.2245 0 14.1369 0 9.11278C0 4.08758 4.08758 0 9.11278 0ZM9.11278 16.3395C13.0974 16.3395 16.3395 13.0974 16.3395 9.11278C16.3395 5.12818 13.0974 1.88608 9.11278 1.88608C5.12709 1.88608 1.88499 5.12818 1.88499 9.11278C1.88499 13.0974 5.12709 16.3395 9.11278 16.3395Z"
                     fill=""
-                    className="fill-paragraph dark:fill-white"
+                    className="fill-paragraph"
                   />
                 </svg>
               </span>
               <input
-                className="font-jakartaeholder:font-jakarta placer:text-paragraph-light focus:border-primary dark:text-paragraph-light dark:focus:border-primary w-full rounded-[60px] border border-gray-200 py-5 pr-5 pl-12 transition-all duration-300 focus:outline-none dark:border-gray-600 dark:bg-transparent"
+                className="font-jakartaeholder:font-jakarta placer:text-paragraph-light focus:border-primary w-full rounded-[60px] border border-gray-200 py-5 pr-5 pl-12 transition-all duration-300 focus:outline-none"
                 placeholder="Search..."
                 type="text"
                 value={search}
@@ -63,11 +63,11 @@ const BlogSidebar = ({ blogSidebarData, setActive, search, setSearch }) => {
           </div>
           <div className="mb-12">
             <h3 className="mb-3">Categories</h3>
-            <div className="[&>*:not(:last-child)]:border-b [&>*:not(:last-child)]:border-dashed [&>*:not(:last-child)]:border-gray-200 dark:[&>*:not(:last-child)]:border-gray-600">
+            <div className="[&>*:not(:last-child)]:border-b [&>*:not(:last-child)]:border-dashed [&>*:not(:last-child)]:border-gray-200">
               {uniqueCategories.map((category) => (
                 <Link
                   href={`/categories/${category.data.categories}`}
-                  className={`group font-jakartare:bg-paragraph relative flex items-center justify-between py-5 text-lg font-medium before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:before:bg-white ${
+                  className={`group font-jakartare:bg-paragraph relative flex items-center justify-between py-5 text-lg font-medium before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 ${
                     setActive == category.data.categories ? 'blogActive' : ''
                   } `}
                   key={category}>
@@ -110,7 +110,7 @@ const BlogSidebar = ({ blogSidebarData, setActive, search, setSearch }) => {
                 <div key={item.data.tags} className={`${setActive == item.data.tags ? 'tagActive group' : ''}`}>
                   <Link
                     href={`/tags/${item.data.tags}`}
-                    className="btn-outline btn-sm group-[.tagActive]:bg-paragraph dark:group-[.tagActive]:bg-primary dark:group-[.tagActive]:text-paragraph group-[.tagActive]:text-white">
+                    className="btn-outline btn-sm group-[.tagActive]:bg-paragraph group-[.tagActive]:text-white">
                     {item.data.tags}
                   </Link>
                 </div>

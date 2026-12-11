@@ -117,4 +117,3 @@
   --text-tagline-3: 0.75rem;
   --text-tagline-3--line-height: 150%;
 }
-@custom-variant dark (&:where(.dark, .dark *));

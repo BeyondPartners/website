@@ -40,27 +40,11 @@ const Hero = () => {
             <div className="absolute -bottom-150 left-1/2 -z-10 h-full w-full -translate-x-1/2 bg-[url('/images/hero-gradient.png')] bg-contain bg-center bg-no-repeat p-[350px] opacity-70 md:hidden"></div>
             <div className="h-full w-full">
               <div className="relative">
-                <Image
-                  src={PaymentImage}
-                  alt="hero Image"
-                  className="rounded-medium shadow-nav inline-block w-full dark:hidden"
-                />
-                <Image
-                  src={PaymentImageDark}
-                  alt="hero Image"
-                  className="rounded-medium shadow-nav hidden w-full dark:inline-block"
-                />
+                <Image src={PaymentImage} alt="hero Image" className="rounded-medium shadow-nav inline-block w-full" />
+                <Image src={PaymentImageDark} alt="hero Image" className="rounded-medium shadow-nav hidden w-full" />
                 <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 max-lg:w-4/5 max-md:w-[285px] lg:aspect-video lg:w-[285px]">
-                  <Image
-                    src={PaymentImageDevice}
-                    alt="hero Image"
-                    className="rounded-t-medium inline-block w-full dark:hidden"
-                  />
-                  <Image
-                    src={PaymentImageDeviceDark}
-                    alt="hero Image"
-                    className="rounded-t-medium hidden w-full dark:inline-block"
-                  />
+                  <Image src={PaymentImageDevice} alt="hero Image" className="rounded-t-medium inline-block w-full" />
+                  <Image src={PaymentImageDeviceDark} alt="hero Image" className="rounded-t-medium hidden w-full" />
                 </div>
               </div>
             </div>

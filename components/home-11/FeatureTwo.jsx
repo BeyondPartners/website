@@ -27,22 +27,22 @@ const FeatureTwo = () => {
             </div>
           </FadeUpAnimation>
           <div>
-            <FadeUpAnimation className="dark:bg-dark-200 rounded-medium shadow-nav bg-white p-2.5">
-              <div className="flex flex-col items-center justify-between gap-8 rounded border border-dashed border-gray-100 py-6 md:flex-row md:gap-0 dark:border-gray-600">
-                <div className="flex flex-1 flex-col items-center space-y-6 border-dashed border-gray-400/25 py-6 md:border-r dark:border-gray-500/20">
+            <FadeUpAnimation className="rounded-medium shadow-nav bg-white p-2.5">
+              <div className="flex flex-col items-center justify-between gap-8 rounded border border-dashed border-gray-100 py-6 md:flex-row md:gap-0">
+                <div className="flex flex-1 flex-col items-center space-y-6 border-dashed border-gray-400/25 py-6 md:border-r">
                   <figure className="bg-primary flex h-[52px] w-20 items-center justify-center rounded-full px-7 py-3.5">
                     <img src="images/avatar/check-circle.svg" alt="Project completed" className="size-6" />
                   </figure>
-                  <h2 className="flex items-center gap-0.5 text-xl font-normal dark:text-white">
+                  <h2 className="flex items-center gap-0.5 text-xl font-normal">
                     <CounterAnimation number={30} />% Faster tenant onboarding
                   </h2>
                 </div>
 
-                <div className="flex flex-1 flex-col items-center space-y-6 border-dashed border-gray-400/25 py-6 md:border-r dark:border-gray-500/20">
+                <div className="flex flex-1 flex-col items-center space-y-6 border-dashed border-gray-400/25 py-6 md:border-r">
                   <figure className="bg-primary flex h-[52px] w-20 items-center justify-center rounded-full px-7 py-3.5">
                     <img src="images/avatar/users.svg" alt="Team members" className="size-6" />
                   </figure>
-                  <h2 className="flex items-center gap-1 text-xl font-normal dark:text-white">
+                  <h2 className="flex items-center gap-1 text-xl font-normal">
                     <CounterAnimation number={2} />x More lead conversion
                   </h2>
                 </div>
@@ -51,7 +51,7 @@ const FeatureTwo = () => {
                   <figure className="bg-primary flex h-[52px] w-20 items-center justify-center rounded-full px-7 py-3.5">
                     <img src="images/avatar/thumbs-up.svg" alt="Satisfied clients" className="size-6" />
                   </figure>
-                  <h2 className="flex items-center gap-1 text-xl font-normal dark:text-white">
+                  <h2 className="flex items-center gap-1 text-xl font-normal">
                     <CounterAnimation number={99} />% System Uptime
                   </h2>
                 </div>

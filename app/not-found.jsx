@@ -17,7 +17,7 @@ const NotFound = () => {
       <main className="mb-150 pt-[200px]">
         <FadeUpAnimation className="relative container">
           <div className="mx-auto max-w-[700px] text-center">
-            <h1 className="from-0to-primary/0 from-primary bg-gradient-to-b to-90% bg-clip-text text-[140px] leading-[1] font-bold text-transparent dark:text-transparent">
+            <h1 className="from-0to-primary/0 from-primary bg-gradient-to-b to-90% bg-clip-text text-[140px] leading-[1] font-bold text-transparent">
               404
             </h1>
             <p className="section-tagline -mt-16">Error</p>

@@ -40,18 +40,10 @@ const Feature = () => {
         {userManageCard?.map((userCard) => (
           <div
             key={userCard.id}
-            className="rounded-medium shadow-nav dark:bg-dark-200 relative max-w-[402px] border border-solid border-transparent bg-white p-8 transition-colors hover:transition-colors max-lg:p-5 hover:dark:border-gray-600">
+            className="rounded-medium shadow-nav relative max-w-[402px] border border-solid border-transparent bg-white p-8 transition-colors hover:transition-colors max-lg:p-5">
             <figure>
-              <Image
-                src={userCard.img}
-                alt="User ManageMent Light Image "
-                className="inline-block h-full w-full dark:hidden"
-              />
-              <Image
-                src={userCard.darkImg}
-                alt="User ManageMent Dark Image "
-                className="hidden h-full w-full dark:inline-block"
-              />
+              <Image src={userCard.img} alt="User ManageMent Light Image " className="inline-block h-full w-full" />
+              <Image src={userCard.darkImg} alt="User ManageMent Dark Image " className="hidden h-full w-full" />
             </figure>
             <figcaption>
               <h3 className="mt-10 mb-2.5 max-w-[70%] leading-8">{userCard.title}</h3>

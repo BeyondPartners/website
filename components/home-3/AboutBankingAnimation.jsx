@@ -15,7 +15,7 @@ const AboutBankingAnimation = () => {
       <motion.img
         src="/images/about/onlinePayment.png"
         alt="banking image"
-        className="max-w-[250px] lg:max-w-[320px] xl:max-w-[420px] dark:hidden"
+        className="max-w-[250px] lg:max-w-[320px] xl:max-w-[420px]"
         ref={ref}
         initial="initial"
         animate={controlAnimation}
@@ -24,7 +24,7 @@ const AboutBankingAnimation = () => {
       <motion.img
         src="/images/about/onlinePayment-dark.png"
         alt="banking image"
-        className="hidden max-w-[250px] lg:max-w-[320px] xl:max-w-[420px] dark:inline-block"
+        className="hidden max-w-[250px] lg:max-w-[320px] xl:max-w-[420px]"
         ref={ref}
         initial="initial"
         animate={controlAnimation}
@@ -34,7 +34,7 @@ const AboutBankingAnimation = () => {
         <motion.img
           src="/images/about/onlinePayment-shape.png"
           alt="banking image"
-          className="dark:hidden"
+          className=""
           ref={ref2}
           initial="initial"
           animate={controlAnimation2}
@@ -43,7 +43,7 @@ const AboutBankingAnimation = () => {
         <motion.img
           src="/images/about/onlinePayment-shape-dark.png"
           alt="banking image"
-          className="hidden dark:inline-block"
+          className="hidden"
           ref={ref2}
           initial="initial"
           animate={controlAnimation2}

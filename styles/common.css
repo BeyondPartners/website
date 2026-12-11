@@ -31,13 +31,10 @@ body {
   .beyond-partners-wordmark {
     color: var(--color-accent, #e8886b) !important;
   }
-  .dark .beyond-partners-wordmark {
-    color: color-mix(in srgb, var(--color-accent, #e8886b) 88%, white) !important;
-  }
 }
 
 .mobile-menu {
-  @apply bg-white dark:bg-dark fixed top-0 right-0 z-[9999] h-screen w-full rounded-none p-2.5 px-10 transition-all duration-500 ease-in-out;
+  @apply bg-white fixed top-0 right-0 z-[9999] h-screen w-full rounded-none p-2.5 px-10 transition-all duration-500 ease-in-out;
 }
 
 .mobile-menu.open {
@@ -49,7 +46,7 @@ body {
 }
 
 .active {
-  @apply border-[#e5e7eb] dark:border-gray-500/20 dark:bg-dark-200 bg-white;
+  @apply border-[#e5e7eb] bg-white;
 }
 
 .section-tagline {
@@ -99,16 +96,16 @@ body {
 }
 
 .social-link li svg path {
-  @apply fill-paragraph transition-all duration-300 ease-linear dark:fill-gray-100;
+  @apply fill-paragraph transition-all duration-300 ease-linear;
 }
 
 /* Swiper Pagination */
 .swiper-pagination-bullet {
-  @apply border-paragraph dark:border-primary h-[9px] w-[9px] rounded-full border bg-transparent opacity-100;
+  @apply border-paragraph h-[9px] w-[9px] rounded-full border bg-transparent opacity-100;
 }
 
 .swiper-pagination-bullet.swiper-pagination-bullet-active {
-  @apply border-paragraph bg-primary dark:border-primary dark:bg-primary/25 h-3.5 w-3.5 rounded-full border;
+  @apply border-paragraph bg-primary h-3.5 w-3.5 rounded-full border;
 }
 
 .swiper-pagination-bullets {
@@ -189,7 +186,7 @@ body {
 }
 
 .singlePage ul li {
-  @apply font-jakarta relative pl-10 font-semibold dark:text-white;
+  @apply font-jakarta relative pl-10 font-semibold;
 }
 
 .singlePage ul li:not(:last-child) {
@@ -197,7 +194,7 @@ body {
 }
 
 .singlePage ul li:before {
-  @apply text-paragraph dark:text-primary absolute left-0 h-7 w-7 content-[url('/images/checkmark.svg')] max-md:top-0 md:top-1/2 md:-translate-y-1/2 dark:content-[url('/images/checkmark-dark.svg')];
+  @apply text-paragraph absolute left-0 h-7 w-7 content-[url('/images/checkmark.svg')] max-md:top-0 md:top-1/2 md:-translate-y-1/2;
 }
 
 .singlePage div {
@@ -223,15 +220,11 @@ body {
 }
 
 .legalContent hr {
-  @apply my-8 border-t border-gray-200 dark:border-[#313330];
+  @apply my-8 border-t border-gray-200;
 }
 
 .legalContent ul {
   @apply mb-4 list-disc space-y-1 pl-5;
-}
-
-.legalContent ul li {
-  @apply dark:text-white;
 }
 
 .legalContent strong {
@@ -256,7 +249,7 @@ body {
 }
 
 .modal-close {
-  @apply bg-primary dark:text-paragraph absolute -top-12 right-4 cursor-pointer rounded-full px-[18px] py-3 text-base lg:-top-8 lg:-right-8;
+  @apply bg-primary absolute -top-12 right-4 cursor-pointer rounded-full px-[18px] py-3 text-base lg:-top-8 lg:-right-8;
 }
 
 .modal-video-align {
@@ -338,27 +331,6 @@ body {
   width: 350px;
   height: 350px;
   content: '';
-}
-
-/* Dark Mode */
-.dark .integration-slider::after {
-  background: linear-gradient(270deg, #191917 30.7%, rgba(25, 25, 23, 0) 100%);
-}
-
-.dark .integration-slider::before {
-  background: linear-gradient(90deg, #191917 30.7%, rgba(25, 25, 23, 0) 100%);
-}
-
-.dark .integration-slider-shape {
-  background: linear-gradient(180deg, rgba(177, 227, 70, 0.6) 0%, rgba(177, 227, 70, 0.3) 100%);
-}
-
-.dark .integration-slider-shape::after {
-  background: linear-gradient(180deg, rgba(177, 227, 70, 0.2) 0%, rgba(177, 227, 70, 0.1) 100%);
-}
-
-.dark .integration-slider-shape::before {
-  background: linear-gradient(180deg, rgba(177, 227, 70, 0.2) 0%, rgba(177, 227, 70, 0.1) 100%);
 }
 
 /* Tabs */

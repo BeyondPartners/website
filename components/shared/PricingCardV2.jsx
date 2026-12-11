@@ -5,10 +5,10 @@ import Link from 'next/link'
 const PricingCardV2 = ({ price, isAnnual }) => {
   return (
     <div>
-      <div className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5">
+      <div className="rounded-medium shadow-box bg-white p-2.5">
         <div
           className={cn(
-            'rounded border border-dashed border-gray-100 p-8 max-md:p-5 dark:border-gray-600',
+            'rounded border border-dashed border-gray-100 p-8 max-md:p-5',
             price.featured && 'lg:px-8 lg:pt-3 lg:pb-15',
           )}>
           {price.featured && (
@@ -34,9 +34,9 @@ const PricingCardV2 = ({ price, isAnnual }) => {
               <p>Per Month</p>
             </div>
           )}
-          <div className={cn('mb-8 rounded-lg p-6', price.featured ? 'bg-primary' : 'bg-primary/10 dark:bg-primary/5')}>
-            <h3 className={cn('mb-2', price.featured && 'text-paragraph dark:text-paragraph')}>{price.title}</h3>
-            <p className={cn('', price.featured && 'text-paragraph dark:text-paragraph')}>{price.desc}</p>
+          <div className={cn('mb-8 rounded-lg p-6', price.featured ? 'bg-primary' : 'bg-primary/10')}>
+            <h3 className={cn('mb-2', price.featured && 'text-paragraph')}>{price.title}</h3>
+            <p className={cn('', price.featured && 'text-paragraph')}>{price.desc}</p>
           </div>
           <ul className="relative">
             {price.priceList.map((items, i) => (
@@ -59,7 +59,7 @@ const PricingCardV2 = ({ price, isAnnual }) => {
               Get Started Now
             </Link>
           ) : (
-            <Link href="/contact" className="btn-outline w-full py-3 text-center dark:bg-transparent">
+            <Link href="/contact" className="btn-outline w-full py-3 text-center">
               Start Free Trial
             </Link>
           )}

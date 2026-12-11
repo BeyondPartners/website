@@ -22,9 +22,9 @@ const TestimonialV2 = () => {
             {TestimonialData.map((testimonial, i) => (
               <FadeUpOneByOneAnimation
                 i={i}
-                className="rounded-medium shadow-nav dark:bg-dark-200 flex h-full min-h-0 flex-col bg-white p-2.5"
+                className="rounded-medium shadow-nav flex h-full min-h-0 flex-col bg-white p-2.5"
                 key={testimonial.id}>
-                <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-8 dark:border-gray-600">
+                <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-8">
                   <div className="flex shrink-0 items-center pb-7">
                     {testimonial.logoLight ? (
                       <Image
@@ -43,18 +43,18 @@ const TestimonialV2 = () => {
                     )}
                     <div className="block">
                       <h3 className="text-base font-semibold">{testimonial.author.name}</h3>
-                      <p className="font-jakarta text-paragraph-light text-sm font-medium dark:text-[#A1A49D]">
+                      <p className="font-jakarta text-paragraph-light text-sm font-medium">
                         {testimonial.author.designation}
                       </p>
                     </div>
                   </div>
 
-                  <blockquote className="text-paragraph mb-0 min-h-0 flex-1 pb-7 leading-[1.75] italic dark:text-white">
+                  <blockquote className="text-paragraph mb-0 min-h-0 flex-1 pb-7 leading-[1.75] italic">
                     &ldquo;{testimonial.testimonial}&rdquo;
                   </blockquote>
                   {testimonial.date ? (
-                    <div className="mt-auto flex shrink-0 items-center justify-end border-t border-dashed border-gray-100 pt-7 dark:border-gray-600">
-                      <p className="text-paragraph-light dark:text-paragraph-light text-sm">{testimonial.date}</p>
+                    <div className="mt-auto flex shrink-0 items-center justify-end border-t border-dashed border-gray-100 pt-7">
+                      <p className="text-paragraph-light text-sm">{testimonial.date}</p>
                     </div>
                   ) : null}
                 </div>

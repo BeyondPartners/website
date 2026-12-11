@@ -10,11 +10,11 @@ const FaqItem = ({ id, question, answer, isOpen, onClick }) => {
   const prefersReducedMotion = useReducedMotion()
 
   return (
-    <div className="faq-item rounded-medium dark:bg-dark-200 bg-white p-2.5 max-xl:rounded-none max-xl:border-b max-xl:border-gray-200 max-xl:bg-transparent max-xl:p-0 max-xl:first:border-t dark:max-xl:border-gray-600">
+    <div className="faq-item rounded-medium bg-white p-2.5 max-xl:rounded-none max-xl:border-b max-xl:border-gray-200 max-xl:bg-transparent max-xl:p-0 max-xl:first:border-t">
       <button
         type="button"
         id={buttonId}
-        className={`faq-header dark:bg-dark-200 flex w-full items-center gap-4 rounded border border-dashed border-gray-100 bg-white px-5 py-4 max-xl:rounded-none max-xl:border-0 max-xl:bg-transparent max-xl:px-0 max-xl:py-4 dark:border-gray-600 ${hasAnswer ? 'cursor-pointer' : 'cursor-default'}`}
+        className={`faq-header flex w-full items-center gap-4 rounded border border-dashed border-gray-100 bg-white px-5 py-4 max-xl:rounded-none max-xl:border-0 max-xl:bg-transparent max-xl:px-0 max-xl:py-4 ${hasAnswer ? 'cursor-pointer' : 'cursor-default'}`}
         onClick={hasAnswer ? onClick : undefined}
         aria-expanded={hasAnswer ? isOpen : undefined}
         aria-controls={hasAnswer ? panelId : undefined}>
@@ -62,7 +62,7 @@ const FaqItem = ({ id, question, answer, isOpen, onClick }) => {
                 ? { height: 'auto' }
                 : { height: contentHeight?.current?.scrollHeight }
           }>
-          <p className="border-accent/10 bg-accent/4 text-paragraph-light mx-5 mt-2 mb-5 rounded-lg border px-5 py-3.5 text-sm leading-relaxed max-xl:mx-0 max-xl:mt-1 max-xl:mb-4 max-xl:px-4 dark:border-white/10 dark:bg-white/4 dark:text-[#A1A49D]">
+          <p className="border-accent/10 bg-accent/4 text-paragraph-light mx-5 mt-2 mb-5 rounded-lg border px-5 py-3.5 text-sm leading-relaxed max-xl:mx-0 max-xl:mt-1 max-xl:mb-4 max-xl:px-4">
             {answer}
           </p>
         </div>

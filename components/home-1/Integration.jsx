@@ -3,7 +3,7 @@ import IntegrationAnimation from './IntegrationAnimation'
 
 const Integration = () => {
   return (
-    <section className="dark:bg-dark-300 bg-white pb-150 max-md:pb-20">
+    <section className="bg-white pb-150 max-md:pb-20">
       <div className="relative z-10 container">
         <div className="mx-auto max-w-[620px] text-center">
           <p className="section-tagline">Top Integration</p>

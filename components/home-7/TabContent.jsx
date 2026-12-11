@@ -46,15 +46,15 @@ const TabContent = () => {
   const [selectedTab, setSelectedTab] = useState(0)
   return (
     <>
-      <div className="shadow-box dark:bg-dark-200 mb-8 rounded-[90px] bg-white p-2.5">
-        <div className="rounded-large h-full border border-dashed border-gray-100 p-2.5 text-center dark:border-gray-600">
+      <div className="shadow-box mb-8 rounded-[90px] bg-white p-2.5">
+        <div className="rounded-large h-full border border-dashed border-gray-100 p-2.5 text-center">
           <ul className="flex items-center gap-3 overflow-auto">
             {TabItemList.map((tabItem, index) => (
               <li
                 className={cn('tab group', selectedTab === index ? 'tab-active' : '')}
                 key={tabItem.id}
                 onClick={() => setSelectedTab(index)}>
-                <span className="hover:bg-paragraph group-[.tab-active]:border-paragraph group-[.tab-active]:bg-paragraph dark:hover:bg-primary dark:hover:text-paragraph dark:group-[.tab-active]:border-primary dark:group-[.tab-active]:bg-primary dark:group-[.tab-active]:text-paragraph cursor-pointer rounded-[60px] border border-gray-200 px-5 py-2 leading-[22px] font-medium transition-colors duration-500 group-[.tab-active]:text-white hover:text-white hover:duration-500 dark:border-gray-600">
+                <span className="hover:bg-paragraph group-[.tab-active]:border-paragraph group-[.tab-active]:bg-paragraph cursor-pointer rounded-[60px] border border-gray-200 px-5 py-2 leading-[22px] font-medium transition-colors duration-500 group-[.tab-active]:text-white hover:text-white hover:duration-500">
                   {tabItem.title}
                 </span>
               </li>
@@ -70,26 +70,26 @@ const TabContent = () => {
             <ul className="[&>*:not(:last-child)]:mb-6 max-md:[&>*:not(:last-child)]:mb-4">
               {tabContents.itemOneText && (
                 <li className="flex items-center gap-x-2">
-                  <span className="shadow-icon item-center dark:bg-dark-200 relative flex justify-center gap-6 rounded-full bg-white">
+                  <span className="shadow-icon item-center relative flex justify-center gap-6 rounded-full bg-white">
                     <CryptoIconOne />
                   </span>
-                  <span className="dark:text-white">{tabContents.itemOneText} </span>
+                  <span className="">{tabContents.itemOneText} </span>
                 </li>
               )}
               {tabContents.itemTwoText && (
                 <li className="flex items-center gap-x-2">
-                  <span className="shadow-icon item-center dark:bg-dark-200 relative flex justify-center rounded-full bg-white">
+                  <span className="shadow-icon item-center relative flex justify-center rounded-full bg-white">
                     <CryptoIconTwo />
                   </span>
-                  <span className="dark:text-white"> {tabContents.itemTwoText} </span>
+                  <span className=""> {tabContents.itemTwoText} </span>
                 </li>
               )}
               {tabContents.itemThreeText && (
                 <li className="flex items-center gap-x-2">
-                  <span className="shadow-icon item-center dark:bg-dark-200 relative flex justify-center rounded-full bg-white">
+                  <span className="shadow-icon item-center relative flex justify-center rounded-full bg-white">
                     <CryptoIconThree />
                   </span>
-                  <span className="dark:text-white"> {tabContents.itemThreeText} </span>
+                  <span className=""> {tabContents.itemThreeText} </span>
                 </li>
               )}
             </ul>

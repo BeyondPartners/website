@@ -21,15 +21,11 @@ const CoreValueAnimation = () => {
       initial="initial"
       animate={controlAnimation}
       variants={fadeUpAnimation}>
-      <Image
-        src={imageOnlineValue}
-        alt="banking image"
-        className="max-w-[250px] lg:max-w-[320px] xl:max-w-[420px] dark:hidden"
-      />
+      <Image src={imageOnlineValue} alt="banking image" className="max-w-[250px] lg:max-w-[320px] xl:max-w-[420px]" />
       <Image
         src={imageOnlineValueDark}
         alt="banking image"
-        className="hidden max-w-[250px] lg:max-w-[320px] xl:max-w-[420px] dark:inline-block"
+        className="hidden max-w-[250px] lg:max-w-[320px] xl:max-w-[420px]"
       />
       <motion.div
         className="absolute top-auto right-auto bottom-8 left-0 max-w-[180px] md:max-w-[250px] xl:max-w-[344px]"
@@ -37,8 +33,8 @@ const CoreValueAnimation = () => {
         initial="initial"
         animate={controlAnimation2}
         variants={fadeFromRightAnimation}>
-        <Image src={imageShape} alt="banking image" className="dark:hidden" />
-        <Image src={imageShapeDark} alt="banking image" className="hidden dark:inline-block" />
+        <Image src={imageShape} alt="banking image" className="" />
+        <Image src={imageShapeDark} alt="banking image" className="hidden" />
       </motion.div>
 
       <div className="absolute top-auto right-auto bottom-8 left-0 max-w-[180px] md:max-w-[250px] xl:max-w-[344px]"></div>

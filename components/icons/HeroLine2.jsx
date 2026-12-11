@@ -15,8 +15,8 @@ const HeroLine2 = () => {
           x2="924.85"
           y2="1.19998"
           gradientUnits="userSpaceOnUse">
-          <stop stopColor="" className="stop-color dark:stop-color-dark" />
-          <stop offset="0.694321" stopOpacity="0" stopColor="" className="stop-color dark:stop-color-dark" />
+          <stop stopColor="" className="stop-color" />
+          <stop offset="0.694321" stopOpacity="0" stopColor="" className="stop-color" />
         </linearGradient>
       </defs>
     </svg>

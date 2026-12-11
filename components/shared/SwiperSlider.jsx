@@ -35,13 +35,13 @@ const SwiperSlider = () => {
       {TestimonialData.slice(0, 5).map((testimonial) => (
         <SwiperSlide
           key={testimonial.id}
-          className="swiper-slide rounded-medium shadow-nav dark:bg-dark-200 flex h-auto flex-col bg-white p-2.5">
-          <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-7 dark:border-gray-600">
-            <blockquote className="text-paragraph min-h-0 flex-1 pb-7 leading-[1.75] italic dark:text-white">
+          className="swiper-slide rounded-medium shadow-nav flex h-auto flex-col bg-white p-2.5">
+          <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-7">
+            <blockquote className="text-paragraph min-h-0 flex-1 pb-7 leading-[1.75] italic">
               &ldquo;{testimonial.testimonial}&rdquo;
             </blockquote>
 
-            <div className="mt-auto flex shrink-0 items-center border-t border-dashed border-gray-100 pt-7 dark:border-gray-600">
+            <div className="mt-auto flex shrink-0 items-center border-t border-dashed border-gray-100 pt-7">
               {testimonial.logoLight ? (
                 <Image
                   src={testimonial.logoLight}
@@ -59,7 +59,7 @@ const SwiperSlider = () => {
               )}
               <div className="block">
                 <h3 className="text-base font-semibold">{testimonial.author.name}</h3>
-                <p className="font-jakarta text-paragraph-light text-sm font-medium dark:text-[#A1A49D]">
+                <p className="font-jakarta text-paragraph-light text-sm font-medium">
                   {testimonial.author.designation}
                 </p>
               </div>

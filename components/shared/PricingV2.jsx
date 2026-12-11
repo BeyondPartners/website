@@ -11,7 +11,7 @@ const PricingV2 = ({
 }) => {
   const [isAnnual, setIsAnnual] = useState(false)
   return (
-    <section className={cn('dark:bg-dark-300 relative -z-0 overflow-hidden bg-white', className)}>
+    <section className={cn('relative -z-0 overflow-hidden bg-white', className)}>
       <div className="container">
         <div className={`${largeTitle ? 'max-w-[900px]' : ''} relative z-100 mx-auto mb-12 text-center`}>
           <div className={cn(showPricingText ? '' : 'hidden')}>
@@ -32,7 +32,7 @@ const PricingV2 = ({
           </div>
           <div className="pricing mt-4">
             <label className="relative z-[110] inline-flex cursor-pointer items-center">
-              <span className="text-paragraph mr-2.5 text-base font-semibold dark:text-white">Monthly</span>
+              <span className="text-paragraph mr-2.5 text-base font-semibold">Monthly</span>
               <input
                 type="checkbox"
                 id="priceCheck"
@@ -40,7 +40,7 @@ const PricingV2 = ({
                 onChange={(e) => setIsAnnual(e.target.checked)}
               />
               <div className="bg-paragraph after:bg-primary relative h-[34px] w-15 rounded-[20px] before:absolute before:top-1/2 before:left-1/2 before:h-[calc(100%-10px)] before:w-[calc(100%-10px)] before:-translate-x-1/2 before:-translate-y-1/2 before:rounded-[20px] before:border before:border-dashed before:border-white/40 before:content-[''] after:absolute after:start-[5px] after:top-1/2 after:h-6 after:w-6 after:-translate-y-1/2 after:rounded-full after:transition-all after:content-[''] peer-checked:after:start-[7px] peer-checked:after:translate-x-full"></div>
-              <span className="text-paragraph ms-2.5 text-base font-semibold dark:text-white">Yearly</span>
+              <span className="text-paragraph ms-2.5 text-base font-semibold">Yearly</span>
             </label>
           </div>
         </div>

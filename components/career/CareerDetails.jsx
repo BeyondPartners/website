@@ -14,7 +14,7 @@ const CareerDetails = () => {
       <div className="absolute -top-[300px] left-1/2 -z-10 h-[550px] w-full -translate-x-1/2 bg-[url('/images/hero-gradient.png')] bg-cover bg-center bg-no-repeat opacity-70 md:hidden"></div>
       <div className="container">
         <motion.div
-          className="rounded-medium shadow-nav dark:bg-dark-200 mb-12 bg-white p-2.5 max-md:h-[400px]"
+          className="rounded-medium shadow-nav mb-12 bg-white p-2.5 max-md:h-[400px]"
           ref={ref}
           initial="initial"
           animate={controlAnimation}

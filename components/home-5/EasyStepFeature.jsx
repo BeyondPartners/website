@@ -47,14 +47,11 @@ const EasyStepFeature = () => {
         <div className="1xl:gap-x-24 grid grid-cols-2 items-center gap-10 max-md:grid-cols-1">
           <div className="[&amp;>*:not(:last-child)]:mb-8 max-md:order-1">
             {easyStepPlan?.map((plan, i) => (
-              <FadeUpOneByOneAnimation
-                i={i}
-                className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5"
-                key={plan.id}>
-                <div className="rounded border border-dashed border-gray-100 p-8 max-md:p-4 dark:border-gray-600">
+              <FadeUpOneByOneAnimation i={i} className="rounded-medium shadow-box bg-white p-2.5" key={plan.id}>
+                <div className="rounded border border-dashed border-gray-100 p-8 max-md:p-4">
                   <div className="flex gap-10 max-lg:gap-5">
-                    <div className="bg-primary relative flex size-10 shrink-0 items-center justify-center rounded-full after:absolute after:top-1/2 after:left-1/2 after:size-[30px] after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:border after:border-dashed after:border-gray-300 dark:after:border-gray-600">
-                      <p className="font-jakarta text-paragraph dark:text-paragraph font-bold">{plan.id}</p>
+                    <div className="bg-primary relative flex size-10 shrink-0 items-center justify-center rounded-full after:absolute after:top-1/2 after:left-1/2 after:size-[30px] after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:border after:border-dashed after:border-gray-300">
+                      <p className="font-jakarta text-paragraph font-bold">{plan.id}</p>
                     </div>
                     <div>
                       <h3 className="mb-2.5">{plan.title}</h3>
@@ -74,14 +71,14 @@ const EasyStepFeature = () => {
             <Image
               src={hostingStep}
               alt="company image"
-              className="aos-init aos-animate dark:hidden"
+              className="aos-init aos-animate"
               placeholder="blur"
               quality={70}
             />
             <Image
               src={hostingStepDark}
               alt="company image"
-              className="aos-init aos-animate hidden dark:inline-block"
+              className="aos-init aos-animate hidden"
               placeholder="blur"
               quality={70}
             />

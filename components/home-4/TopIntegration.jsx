@@ -28,11 +28,8 @@ const TopIntegration = () => {
             </div>
             <div className="grid grid-cols-3 gap-8 max-lg:grid-cols-2 max-md:grid-cols-1">
               {IntegrationData.map((items, i) => (
-                <FadeUpOneByOneAnimation
-                  i={i}
-                  className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5"
-                  key={items.id}>
-                  <div className="rounded border border-dashed border-gray-100 p-10 text-center dark:border-gray-600">
+                <FadeUpOneByOneAnimation i={i} className="rounded-medium shadow-box bg-white p-2.5" key={items.id}>
+                  <div className="rounded border border-dashed border-gray-100 p-10 text-center">
                     <Image
                       src={items.image}
                       alt="value image"

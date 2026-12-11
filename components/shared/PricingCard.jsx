@@ -5,10 +5,10 @@ import Link from 'next/link'
 const PricingCard = ({ price, isAnnual }) => {
   return (
     <div>
-      <div className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5">
+      <div className="rounded-medium shadow-box bg-white p-2.5">
         <div
           className={cn(
-            'rounded border border-dashed border-gray-100 p-8 dark:border-gray-600',
+            'rounded border border-dashed border-gray-100 p-8',
             price.featured && 'lg:px-8 lg:pt-3 lg:pb-15',
           )}>
           {price.featured && (
@@ -36,7 +36,7 @@ const PricingCard = ({ price, isAnnual }) => {
             </div>
           )}
 
-          <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url(/images/banking/border.svg')] after:bg-center after:bg-no-repeat dark:after:bg-[url('/images/banking/border-dark.svg')]">
+          <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url(/images/banking/border.svg')] after:bg-center after:bg-no-repeat">
             {price.priceList.map((items, i) => (
               <li className="mb-6 flex items-center gap-3.5" key={i}>
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -57,7 +57,7 @@ const PricingCard = ({ price, isAnnual }) => {
               Get Started Now
             </Link>
           ) : (
-            <Link href="/contact" className="btn-outline w-full py-3 text-center dark:bg-transparent">
+            <Link href="/contact" className="btn-outline w-full py-3 text-center">
               Start Free Trial
             </Link>
           )}

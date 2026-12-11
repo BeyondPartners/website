@@ -45,8 +45,8 @@ const ChatbotChat = () => {
               animate={controlAnimation}
               variants={fadeUpAnimation}
               className="max-lg:w-full lg:h-[500px] lg:w-[420px]">
-              <Image src={chatbotChatImage} alt="explore" className="rounded-medium dark:hidden" />
-              <Image src={chatbotChatImageDark} alt="explore" className="rounded-medium hidden dark:inline-block" />
+              <Image src={chatbotChatImage} alt="explore" className="rounded-medium" />
+              <Image src={chatbotChatImageDark} alt="explore" className="rounded-medium hidden" />
             </motion.div>
 
             <motion.div
@@ -55,8 +55,8 @@ const ChatbotChat = () => {
               ref={ref}
               animate={controlAnimation}
               variants={fadeFromLeftAnimation}>
-              <Image src={chatbotChatImageSummery} alt="summery" className="dark:hidden" />
-              <Image src={chatbotChatImageSummeryDark} alt="summery" className="hidden dark:inline-block" />
+              <Image src={chatbotChatImageSummery} alt="summery" className="" />
+              <Image src={chatbotChatImageSummeryDark} alt="summery" className="hidden" />
             </motion.div>
             <motion.div
               className="rounded-medium max-xs:top-[220px] absolute max-lg:top-[220px] max-lg:-right-12 max-lg:max-w-[275px] lg:top-[75px] lg:right-0"
@@ -64,8 +64,8 @@ const ChatbotChat = () => {
               ref={ref}
               animate={controlAnimation}
               variants={fadeFromLeftAnimation2}>
-              <Image src={chatbotChatImageExpense} alt="summery" className="dark:hidden" />
-              <Image src={chatbotChatImageExpenseDark} alt="summery" className="hidden dark:inline-block" />
+              <Image src={chatbotChatImageExpense} alt="summery" className="" />
+              <Image src={chatbotChatImageExpenseDark} alt="summery" className="hidden" />
             </motion.div>
             <motion.div
               className="rounded-medium max-xs:top-[110px] absolute max-lg:top-[80px] max-lg:-right-12 max-lg:max-w-[275px] lg:top-[280px] lg:right-0"
@@ -73,8 +73,8 @@ const ChatbotChat = () => {
               ref={ref}
               animate={controlAnimation}
               variants={fadeFromLeftAnimation3}>
-              <Image src={chatbotChatImagePayment} alt="summery" className="dark:hidden" />
-              <Image src={chatbotChatImagePaymentDark} alt="summery" className="hidden dark:inline-block" />
+              <Image src={chatbotChatImagePayment} alt="summery" className="" />
+              <Image src={chatbotChatImagePaymentDark} alt="summery" className="hidden" />
             </motion.div>
           </div>
         </div>

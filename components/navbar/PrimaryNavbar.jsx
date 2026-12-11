@@ -186,7 +186,7 @@ const PrimaryNavbar = ({ locale, dict }) => {
             )}>
             <button
               type="button"
-              className="navbar-toggle-close text-paragraph dark:text-paragraph absolute top-5 right-6 flex size-10 cursor-pointer items-center justify-center rounded-full bg-white outline-none"
+              className="navbar-toggle-close text-paragraph absolute top-5 right-6 flex size-10 cursor-pointer items-center justify-center rounded-full bg-white outline-none"
               onClick={() => setShowMobileMenu(!showMobileMenu)}>
               <FaTimes />
             </button>

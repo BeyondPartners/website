@@ -6,7 +6,7 @@ import Image from 'next/image'
 const Integration = () => {
   const { IntegrationData } = Integrationist
   return (
-    <section className="dark:bg-dark-300 relative bg-white max-lg:overflow-hidden max-md:overflow-hidden">
+    <section className="relative bg-white max-lg:overflow-hidden max-md:overflow-hidden">
       <div className="absolute top-25 right-0 left-0 h-full w-full bg-[url('/images/service-bg.png')] bg-cover bg-center bg-no-repeat opacity-70 sm:hidden"></div>
       <div className="container">
         <div className="mb-12">
@@ -30,7 +30,7 @@ const Integration = () => {
             {IntegrationData?.map((items, i) => (
               <FadeUpOneByOneAnimation
                 i={i}
-                className="dark:bg-dark-200 h-full rounded border border-dashed border-gray-100 bg-white p-8 max-lg:p-5 dark:border-gray-600"
+                className="h-full rounded border border-dashed border-gray-100 bg-white p-8 max-lg:p-5"
                 key={items.id}>
                 <Image src={items.image} alt="image" width={42} height={42} className="mb-6" />
                 <h3 className="mb-2.5">{items.title}</h3>

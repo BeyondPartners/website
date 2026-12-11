@@ -24,7 +24,7 @@ const Rating = () => {
   return (
     <section>
       <div className="container">
-        <div className="rounded-medium shadow-nav dark:bg-dark-200 grid grid-cols-12 items-center gap-5 bg-white p-2.5">
+        <div className="rounded-medium shadow-nav grid grid-cols-12 items-center gap-5 bg-white p-2.5">
           <div className="pl-12 max-lg:col-span-full max-lg:py-12 max-lg:pl-0 max-lg:text-center lg:col-span-5 lg:max-w-[425px]">
             <h2 className="mb-8">
               Thousands of <br />
@@ -35,9 +35,7 @@ const Rating = () => {
           <div className="max-lg:col-span-full lg:col-span-7">
             <div className="grid grid-cols-3 gap-3 max-lg:grid-cols-1">
               {PaymentRatingData.map((item) => (
-                <div
-                  className="rounded border border-dashed border-gray-100 px-7 py-12 text-center dark:border-gray-600"
-                  key={item.id}>
+                <div className="rounded border border-dashed border-gray-100 px-7 py-12 text-center" key={item.id}>
                   <h3 className="mb-5 text-[48px]">{item.rating}</h3>
                   <div className="mb-4">
                     {Array(Math.round(item.rating))

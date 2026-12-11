@@ -39,14 +39,14 @@ const ServiceContent = ({ data }) => {
           </div>
 
           <div className="grid auto-rows-max grid-cols-12 gap-y-15 md:gap-8 lg:gap-16">
-            <div className="rounded-medium shadow-nav dark:bg-dark-200 self-start bg-white p-2.5 max-md:static max-md:col-span-full max-md:hidden md:sticky md:top-20 md:col-span-6 lg:col-span-4">
-              <div className="rounded border border-dashed border-gray-100 px-10 pt-9 pb-7 dark:border-gray-600">
+            <div className="rounded-medium shadow-nav self-start bg-white p-2.5 max-md:static max-md:col-span-full max-md:hidden md:sticky md:top-20 md:col-span-6 lg:col-span-4">
+              <div className="rounded border border-dashed border-gray-100 px-10 pt-9 pb-7">
                 <h3 className="mb-3">Categories</h3>
-                <ul className="[&>*:not(:last-child)]:border-b [&>*:not(:last-child)]:border-dashed [&>*:not(:last-child)]:border-gray-100 dark:[&>*:not(:last-child)]:border-gray-600">
+                <ul className="[&>*:not(:last-child)]:border-b [&>*:not(:last-child)]:border-dashed [&>*:not(:last-child)]:border-gray-100">
                   {ServiceData?.map((services) => (
                     <li className={`group ${services.slug === data.slug ? 'tabActive' : ''}`} key={services.id}>
                       <Link
-                        className="before:bg-paragraph relative flex items-center justify-between py-5 font-medium before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100 dark:before:bg-white"
+                        className="before:bg-paragraph relative flex items-center justify-between py-5 font-medium before:absolute before:bottom-0 before:left-0 before:h-[1px] before:w-full before:origin-right before:scale-x-0 before:transition-transform before:duration-500 before:content-[''] before:hover:origin-left before:hover:scale-x-100"
                         href={`/services/${services.slug}`}>
                         {services.title}
                         <FaAngleRight className="hidden group-[.tabActive]:block" />
@@ -60,7 +60,7 @@ const ServiceContent = ({ data }) => {
               <div className="singlePage relative max-md:mt-20">
                 <h2>{data.title}</h2>
                 <p>{data.serviceDetails}</p>
-                <div className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5">
+                <div className="rounded-medium shadow-nav bg-white p-2.5">
                   <Image
                     src={data.featureImage}
                     alt="service images"
@@ -78,7 +78,7 @@ const ServiceContent = ({ data }) => {
                   ))}
                 </ul>
 
-                <div className="rounded-medium shadow-nav dark:bg-dark-200 relative bg-white p-2.5">
+                <div className="rounded-medium shadow-nav relative bg-white p-2.5">
                   <Image
                     src="/images/services/video-bg.png"
                     alt="service images"

@@ -10,12 +10,12 @@ const TeamMember = ({ image }) => {
   const controlAnimation = useWhileInView(ref)
   return (
     <motion.div
-      className="rounded-medium shadow-box dark:bg-dark-200 self-start bg-white p-2.5"
+      className="rounded-medium shadow-box self-start bg-white p-2.5"
       ref={ref}
       initial="initial"
       animate={controlAnimation}
       variants={fadeUpAnimation}>
-      <div className="rounded bg-gray-100 dark:bg-[#30302F]">
+      <div className="rounded bg-gray-100">
         <Image
           src={image}
           alt="team member image"

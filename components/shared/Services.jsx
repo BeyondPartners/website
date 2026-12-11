@@ -2,7 +2,7 @@ import ServiceBoxes from './ServiceBoxes'
 
 const Services = ({ sectionDetails = true }) => {
   return (
-    <section className="dark:bg-dark-300 relative bg-white pb-150 sm:overflow-hidden">
+    <section className="relative bg-white pb-150 sm:overflow-hidden">
       <div className="absolute top-25 right-0 left-0 h-full w-full bg-[url('/images/service-bg.png')] bg-cover bg-center bg-no-repeat opacity-70 sm:hidden"></div>
       <div className="container">
         {sectionDetails && (

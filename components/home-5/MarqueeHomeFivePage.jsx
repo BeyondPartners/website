@@ -7,7 +7,7 @@ import Marquee from 'react-fast-marquee'
 const MarqueeHomeFivePage = ({
   sectionTitle = true,
   border = true,
-  spacing = 'mt-10 md:mt-[40px]  max-lg:py-20 bg-white dark:bg-dark-300 ',
+  spacing = 'mt-10 md:mt-[40px] max-lg:py-20 bg-white ',
 }) => {
   const { ClientData } = ClientList
   return (
@@ -19,11 +19,11 @@ const MarqueeHomeFivePage = ({
           </div>
         )} */}
 
-        <div className="dark:before:from-dark-gradient dark:after:from-dark-gradient relative py-8 before:absolute before:top-1/2 before:-right-0.5 before:z-10 before:h-[40px] before:w-[120px] before:-translate-y-1/2 before:bg-gradient-to-l before:from-white before:from-[37.5%] after:absolute after:top-1/2 after:-left-0.5 after:z-10 after:h-[40px] after:w-[120px] after:-translate-y-1/2 after:bg-gradient-to-r after:from-white after:from-[37.5%]">
+        <div className="relative py-8 before:absolute before:top-1/2 before:-right-0.5 before:z-10 before:h-[40px] before:w-[120px] before:-translate-y-1/2 before:bg-gradient-to-l before:from-white before:from-[37.5%] after:absolute after:top-1/2 after:-left-0.5 after:z-10 after:h-[40px] after:w-[120px] after:-translate-y-1/2 after:bg-gradient-to-r after:from-white after:from-[37.5%]">
           {border && (
             <div className="absolute top-0 left-0 h-full w-full max-lg:hidden">
-              <Image src={clientBorder} alt="border" className="inline-block dark:hidden" />
-              <Image src={clientBorderDark} alt="border" className="hidden dark:inline-block" />
+              <Image src={clientBorder} alt="border" className="inline-block" />
+              <Image src={clientBorderDark} alt="border" className="hidden" />
             </div>
           )}
 
@@ -33,17 +33,11 @@ const MarqueeHomeFivePage = ({
                 <Image
                   src={clients.imageLight}
                   alt="group"
-                  className="inline-block h-auto w-auto dark:hidden"
+                  className="inline-block h-auto w-auto"
                   width={120}
                   height={22}
                 />
-                <Image
-                  src={clients.imageDark}
-                  alt="group"
-                  className="hidden h-auto w-auto dark:inline-block"
-                  width={120}
-                  height={22}
-                />
+                <Image src={clients.imageDark} alt="group" className="hidden h-auto w-auto" width={120} height={22} />
               </div>
             ))}
           </Marquee>

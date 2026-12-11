@@ -33,10 +33,10 @@ const PricingFeature = () => {
           </div>
           <div className="pricing mt-8">
             <label className="relative z-[110] inline-flex cursor-pointer items-center">
-              <span className="text-paragraph mr-2.5 text-base font-semibold dark:text-white">Monthly</span>
+              <span className="text-paragraph mr-2.5 text-base font-semibold">Monthly</span>
               <input type="checkbox" id="priceCheck" className="peer sr-only" onChange={() => setIsAnnual(!isAnnual)} />
               <div className="bg-paragraph after:bg-primary relative h-[34px] w-15 rounded-[20px] before:absolute before:top-1/2 before:left-1/2 before:h-[calc(100%-10px)] before:w-[calc(100%-10px)] before:-translate-x-1/2 before:-translate-y-1/2 before:rounded-[20px] before:border before:border-dashed before:border-white/40 before:content-[''] after:absolute after:start-[5px] after:top-1/2 after:h-6 after:w-6 after:-translate-y-1/2 after:rounded-full after:transition-all after:content-[''] peer-checked:after:start-[7px] peer-checked:after:translate-x-full"></div>
-              <span className="text-paragraph ms-2.5 text-base font-semibold dark:text-white">Yearly</span>
+              <span className="text-paragraph ms-2.5 text-base font-semibold">Yearly</span>
             </label>
           </div>
         </motion.div>
@@ -51,8 +51,8 @@ const PricingFeature = () => {
             {PricingData.map((price, index) => (
               <div key={index}>
                 {price.featured ? (
-                  <div className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5">
-                    <div className="rounded border border-dashed border-gray-100 p-8 lg:px-8 lg:pt-3 lg:pb-15 dark:border-gray-600">
+                  <div className="rounded-medium shadow-box bg-white p-2.5">
+                    <div className="rounded border border-dashed border-gray-100 p-8 lg:px-8 lg:pt-3 lg:pb-15">
                       <div className="mb-2.5 flex justify-end">
                         <span className="bg-primary text-paragraph -mr-4 rounded-full px-3 py-1.5 font-medium">
                           Save {price.save}
@@ -76,7 +76,7 @@ const PricingFeature = () => {
                         </div>
                       )}
 
-                      <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url('/images/banking/border.svg')] after:bg-center after:bg-no-repeat dark:after:bg-[url('/images/banking/border-dark.svg')]">
+                      <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url('/images/banking/border.svg')] after:bg-center after:bg-no-repeat">
                         {price.priceList.map((items, index) => (
                           <li className="mb-6 flex items-center gap-3.5" key={index}>
                             <svg
@@ -103,8 +103,8 @@ const PricingFeature = () => {
                     </div>
                   </div>
                 ) : (
-                  <div className="rounded-medium shadow-box dark:bg-dark-200 bg-white p-2.5">
-                    <div className="rounded border border-dashed border-gray-100 p-8 dark:border-gray-600">
+                  <div className="rounded-medium shadow-box bg-white p-2.5">
+                    <div className="rounded border border-dashed border-gray-100 p-8">
                       <h3 className="mb-2">{price.title}</h3>
                       <p className="mb-6">{price.desc}</p>
                       {isAnnual ? (
@@ -123,7 +123,7 @@ const PricingFeature = () => {
                         </div>
                       )}
 
-                      <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url(/images/banking/border.svg')] after:bg-center after:bg-no-repeat dark:after:bg-[url('/images/banking/border-dark.svg')]">
+                      <ul className="after:bg-full relative after:absolute after:-top-12 after:h-0.5 after:w-full after:bg-[url(/images/banking/border.svg')] after:bg-center after:bg-no-repeat">
                         {price.priceList.map((items, index) => (
                           <li className="mb-6 flex items-center gap-3.5" key={index}>
                             <svg
@@ -144,7 +144,7 @@ const PricingFeature = () => {
                         ))}
                       </ul>
 
-                      <Link href="/contact" className="btn-outline w-full py-3 text-center dark:bg-transparent">
+                      <Link href="/contact" className="btn-outline w-full py-3 text-center">
                         Start Free Trial
                       </Link>
                     </div>

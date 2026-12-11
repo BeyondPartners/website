@@ -4,7 +4,6 @@ import { DEFAULT_LOCALE, LOCALE_HEADER, isValidLocale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/get-dictionary'
 import { getSiteUrl } from '@/lib/site-url'
 import { cn } from '@/utils/cn'
-import { ThemeModeProvider } from '@/utils/ThemeModeProvider'
 import { Inter, Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google'
 import { cookies, headers } from 'next/headers'
 import PropTypes from 'prop-types'
@@ -57,15 +56,15 @@ export default async function RootLayout({ children }) {
   const lang = locale === 'en' ? 'en' : 'fr'
 
   return (
-    <html lang={lang} suppressHydrationWarning>
+    <html lang={lang}>
       <body
         className={cn(
-          'dark:bg-dark-300 relative overflow-x-hidden bg-white text-base antialiased',
+          'relative overflow-x-hidden bg-white text-base antialiased',
           inter.variable,
           jakarta_sans.variable,
           playfair.variable,
         )}>
-        <ThemeModeProvider>{children}</ThemeModeProvider>
+        {children}
         <CookieConsent gaId={GA_ID} locale={lang} strings={getDictionary(lang).cookies} />
       </body>
     </html>

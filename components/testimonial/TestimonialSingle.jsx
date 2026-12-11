@@ -20,17 +20,17 @@ const TestimonialSingle = () => {
           <div className="grid grid-cols-3 items-stretch gap-11 max-lg:grid-cols-2 max-md:grid-cols-1">
             {TestimonialData.map((testimonial) => (
               <motion.div
-                className="rounded-medium shadow-nav dark:bg-dark-200 flex h-full min-h-0 flex-col bg-white p-2.5"
+                className="rounded-medium shadow-nav flex h-full min-h-0 flex-col bg-white p-2.5"
                 key={testimonial.id}
                 initial="initial"
                 animate="animate"
                 variants={fadeUpAnimation}>
-                <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-7 dark:border-gray-600">
-                  <blockquote className="text-paragraph min-h-0 flex-1 pb-7 leading-[1.75] italic dark:text-white">
+                <div className="flex min-h-0 flex-1 flex-col rounded border border-dashed border-gray-100 p-7">
+                  <blockquote className="text-paragraph min-h-0 flex-1 pb-7 leading-[1.75] italic">
                     &ldquo;{testimonial.testimonial}&rdquo;
                   </blockquote>
 
-                  <div className="mt-auto flex shrink-0 items-center border-t border-dashed border-gray-100 pt-7 dark:border-gray-600">
+                  <div className="mt-auto flex shrink-0 items-center border-t border-dashed border-gray-100 pt-7">
                     {testimonial.logoLight ? (
                       <Image
                         src={testimonial.logoLight}
@@ -48,7 +48,7 @@ const TestimonialSingle = () => {
                     )}
                     <div className="block">
                       <h3 className="text-base font-semibold">{testimonial.author.name}</h3>
-                      <p className="font-jakarta text-paragraph-light text-sm font-medium dark:text-[#A1A49D]">
+                      <p className="font-jakarta text-paragraph-light text-sm font-medium">
                         {testimonial.author.designation}
                       </p>
                     </div>

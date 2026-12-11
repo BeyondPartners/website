@@ -87,16 +87,16 @@ const IntegrationAnimation = () => {
     <>
       <div className="relative -z-10 mx-auto -mt-15 max-w-[1068px] max-md:hidden">
         <div className="relative z-10 w-full py-[175px] max-xl:py-150 max-lg:py-25">
-          <div className="align-center shadow-nav dark:bg-dark-200 relative mx-auto flex h-150 w-150 flex-row justify-center rounded-full bg-white">
-            <div className="align-center bg-primary-100 absolute top-1/2 left-1/2 mx-auto flex h-[122px] w-[122px] -translate-x-1/2 -translate-y-1/2 flex-row justify-center rounded-full dark:bg-[#2B2D2A]">
+          <div className="align-center shadow-nav relative mx-auto flex h-150 w-150 flex-row justify-center rounded-full bg-white">
+            <div className="align-center bg-primary-100 absolute top-1/2 left-1/2 mx-auto flex h-[122px] w-[122px] -translate-x-1/2 -translate-y-1/2 flex-row justify-center rounded-full">
               <span className="text-primary inline-block px-[25px] py-[46px] text-[30px] leading-none font-semibold">
                 aplio
               </span>
             </div>
           </div>
           <div className="absolute top-0 right-auto bottom-auto left-0 block h-full w-1/2">
-            <div className="shadow-box dark:bg-dark-200 absolute top-0 right-auto bottom-auto left-0 aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-0 right-auto bottom-auto left-0 aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image src="/images/twitter.svg" alt="value image" className="inline-block" width={40} height={40} />
               </div>
             </div>
@@ -151,8 +151,8 @@ const IntegrationAnimation = () => {
               </svg>
             </div>
 
-            <div className="shadow-box dark:bg-dark-200 absolute top-1/2 right-auto bottom-auto left-10 aspect-square w-25 -translate-y-1/2 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-1/2 right-auto bottom-auto left-10 aspect-square w-25 -translate-y-1/2 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image src="/images/snapchat.svg" alt="value image" className="inline-block" width={40} height={40} />
               </div>
             </div>
@@ -202,8 +202,8 @@ const IntegrationAnimation = () => {
               </svg>
             </div>
 
-            <div className="shadow-box dark:bg-dark-200 absolute top-auto right-auto bottom-0 left-0 aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-auto right-auto bottom-0 left-0 aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image src="/images/dropbox.svg" alt="value image" className="inline-block" width={40} height={40} />
               </div>
             </div>
@@ -259,8 +259,8 @@ const IntegrationAnimation = () => {
             </div>
           </div>
           <div className="absolute top-0 right-0 bottom-auto left-auto block h-full w-1/2">
-            <div className="shadow-box dark:bg-dark-200 absolute top-0 right-0 bottom-auto left-auto aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-0 right-0 bottom-auto left-auto aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image src="/images/slack.svg" alt="value image" className="inline-block" width={40} height={40} />
               </div>
             </div>
@@ -315,8 +315,8 @@ const IntegrationAnimation = () => {
               </svg>
             </div>
 
-            <div className="shadow-box dark:bg-dark-200 absolute top-1/2 right-10 bottom-auto left-auto aspect-square w-25 -translate-y-1/2 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-1/2 right-10 bottom-auto left-auto aspect-square w-25 -translate-y-1/2 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image src="/images/asana.svg" alt="value image" className="inline-block" width={40} height={40} />
               </div>
             </div>
@@ -366,8 +366,8 @@ const IntegrationAnimation = () => {
               </svg>
             </div>
 
-            <div className="shadow-box dark:bg-dark-200 absolute top-auto right-0 bottom-0 left-auto aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
-              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+            <div className="shadow-box absolute top-auto right-0 bottom-0 left-auto aspect-square w-25 rounded-full bg-white p-2.5 xl:w-[120px]">
+              <div className="1xl:p-2.5 flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
                 <Image
                   src="/images/google-drive.svg"
                   alt="value image"
@@ -431,35 +431,35 @@ const IntegrationAnimation = () => {
         </div>
       </div>
       <div className="mt-10 grid grid-cols-2 gap-8 md:hidden">
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/figma.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>
 
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/dropbox.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>
 
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/twitter.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/slack.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/google-drive.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>
-        <div className="shadow-box dark:bg-dark-200 mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
-          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center dark:border-gray-600">
+        <div className="shadow-box mx-auto aspect-square w-25 rounded-full bg-white p-2.5">
+          <div className="flex aspect-square items-center justify-center rounded-full border border-dashed border-gray-100 text-center">
             <Image src="/images/asana.svg" alt="value image" className="inline-block" width={40} height={40} />
           </div>
         </div>

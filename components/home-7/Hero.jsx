@@ -15,7 +15,7 @@ import Link from 'next/link'
 const Hero = () => {
   return (
     <section
-      className="hero crypto-hero dark:bg-dark-300 relative overflow-hidden bg-white pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25 max-md:pb-[70px]"
+      className="hero crypto-hero relative overflow-hidden bg-white pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25 max-md:pb-[70px]"
       id="scene">
       <Image
         src={bitcoinShape}
@@ -25,12 +25,12 @@ const Hero = () => {
       <Image
         src={heroShapeClip}
         alt="clip"
-        className="animate-floating absolute top-[160px] right-12 hidden max-md:hidden dark:inline-block"
+        className="animate-floating absolute top-[160px] right-12 hidden max-md:hidden"
       />
       <Image
         src={heroShapeClipDark}
         alt="clip"
-        className="animate-floating absolute top-[160px] right-12 max-md:hidden dark:hidden"
+        className="animate-floating absolute top-[160px] right-12 max-md:hidden"
       />
       <div className="bg-primary/50 absolute -top-10 left-1/2 h-[200px] w-full max-w-[900px] -translate-x-1/2 rounded-full blur-[145px]"></div>
 
@@ -50,8 +50,8 @@ const Hero = () => {
               x2="806"
               y2="519"
               gradientUnits="userSpaceOnUse">
-              <stop stopColor="" className="stop-color dark:stop-color-dark" />
-              <stop stopColor="" offset="0.582692" className="stop-color dark:stop-color-dark" stopOpacity="0" />
+              <stop stopColor="" className="stop-color" />
+              <stop stopColor="" offset="0.582692" className="stop-color" stopOpacity="0" />
             </linearGradient>
           </defs>
         </svg>
@@ -73,8 +73,8 @@ const Hero = () => {
               x2="255"
               y2="519"
               gradientUnits="userSpaceOnUse">
-              <stop stopColor="" className="stop-color dark:stop-color-dark" />
-              <stop offset="0.582692" stopColor="" className="stop-color dark:stop-color-dark" stopOpacity="0" />
+              <stop stopColor="" className="stop-color" />
+              <stop offset="0.582692" stopColor="" className="stop-color" stopOpacity="0" />
             </linearGradient>
           </defs>
         </svg>
@@ -101,39 +101,23 @@ const Hero = () => {
               </Link>
             </div>
           </FadeUpAnimation>
-          <FadeUpAnimation className="dark:after:from-dark-gradient/0 dark:after:via-dark-gradient/60 dark:after:to-dark-gradient relative col-span-10 col-start-2 mx-auto h-full after:absolute after:top-0 after:left-0 after:z-10 after:h-full after:w-full after:bg-linear-to-b after:from-white/0 after:from-10% after:via-white/60 after:via-30% after:to-white after:to-100%">
+          <FadeUpAnimation className="relative col-span-10 col-start-2 mx-auto h-full after:absolute after:top-0 after:left-0 after:z-10 after:h-full after:w-full after:bg-linear-to-b after:from-white/0 after:from-10% after:via-white/60 after:via-30% after:to-white after:to-100%">
             <div className="relative z-10">
               <div className="absolute top-20 left-1/2 -z-10 flex -translate-x-1/2 -translate-y-1/2 max-md:hidden max-md:flex-col">
                 <div className="bg-primary-200/25 max-1xl:h-[335px] max-1xl:w-[335px] 1xl:h-[442px] 1xl:w-[442px] rounded-full blur-[145px] max-md:ml-0"></div>
               </div>
               <div className="absolute -top-150 left-1/2 -z-20 -translate-x-1/2">
-                <Image src={heroShapeWorld} alt="crypto-hero-light" className="inline-block dark:hidden" />
-                <Image src={heroShapeWorldDark} alt="crypto-hero-light" className="hidden dark:inline-block" />
+                <Image src={heroShapeWorld} alt="crypto-hero-light" className="inline-block" />
+                <Image src={heroShapeWorldDark} alt="crypto-hero-light" className="hidden" />
               </div>
               <div className="w-10/12">
-                <Image
-                  src={heroGraph}
-                  alt="crypto-hero-light"
-                  className="rounded-medium inline-block w-full dark:hidden"
-                />
-                <Image
-                  src={heroGraphDark}
-                  alt="crypto-hero-light"
-                  className="rounded-medium hidden w-full dark:inline-block"
-                />
+                <Image src={heroGraph} alt="crypto-hero-light" className="rounded-medium inline-block w-full" />
+                <Image src={heroGraphDark} alt="crypto-hero-light" className="rounded-medium hidden w-full" />
               </div>
               <div className="absolute -top-15 right-0 w-2/5">
                 <Image src={heroShapeCoin} alt="" className="absolute top-16 -left-16" />
-                <Image
-                  src={heroDevice}
-                  alt="crypto-hero-light"
-                  className="rounded-medium inline-block w-full dark:hidden"
-                />
-                <Image
-                  src={heroDeviceDark}
-                  alt="crypto-hero-light"
-                  className="rounded-medium hidden w-full dark:inline-block"
-                />
+                <Image src={heroDevice} alt="crypto-hero-light" className="rounded-medium inline-block w-full" />
+                <Image src={heroDeviceDark} alt="crypto-hero-light" className="rounded-medium hidden w-full" />
               </div>
             </div>
           </FadeUpAnimation>

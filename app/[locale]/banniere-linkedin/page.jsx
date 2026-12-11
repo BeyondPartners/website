@@ -64,13 +64,13 @@ export default async function BanniereLinkedInPage({ params }) {
             </h1>
             <p className="text-paragraph-light mb-10 max-w-[720px] text-base leading-relaxed">{b.intro}</p>
 
-            <div className="border-stroke-1 shadow-box dark:border-borderColour-dark dark:bg-dark-200/80 mb-12 border bg-white/80 p-6 backdrop-blur-sm">
+            <div className="border-stroke-1 shadow-box mb-12 border bg-white/80 p-6 backdrop-blur-sm">
               <h2 className="font-jakarta text-paragraph mb-4 text-lg font-semibold">{b.specsTitle}</h2>
               <ul className="text-paragraph-light space-y-3 text-sm">
                 {specs.map((row) => (
                   <li key={row.label}>
                     <span className="text-paragraph font-medium">{row.label}</span>
-                    <span className="text-stroke-2 mx-2 dark:text-gray-200">—</span>
+                    <span className="text-stroke-2 mx-2">—</span>
                     {row.value}
                   </li>
                 ))}
@@ -85,7 +85,7 @@ export default async function BanniereLinkedInPage({ params }) {
             <p className="text-paragraph-light mb-4 text-sm">{b.mockupHint}</p>
 
             <div
-              className="border-stroke-1 dark:border-borderColour-dark shadow-box mx-auto w-full overflow-hidden border"
+              className="border-stroke-1 shadow-box mx-auto w-full overflow-hidden border"
               style={{ maxWidth: `${BANNER_PREVIEW_WIDTH}px` }}>
               <div
                 className="relative flex w-full items-stretch overflow-hidden"
@@ -126,16 +126,12 @@ export default async function BanniereLinkedInPage({ params }) {
             <p className="text-paragraph-light mb-6 text-sm">{b.copyIntro}</p>
             <div className="space-y-4">
               {b.copyBlocks.map((block) => (
-                <div
-                  key={block.title}
-                  className="border-stroke-1 dark:border-borderColour-dark dark:bg-dark-200 rounded-xl border bg-gray-50 p-5">
+                <div key={block.title} className="border-stroke-1 rounded-xl border bg-gray-50 p-5">
                   <p className="font-jakarta text-secondary mb-2 text-xs font-semibold tracking-wide uppercase">
                     {block.title}
                   </p>
                   {block.lines.map((line) => (
-                    <p
-                      key={line}
-                      className="font-jakarta text-paragraph text-base font-medium select-all dark:text-gray-100">
+                    <p key={line} className="font-jakarta text-paragraph text-base font-medium select-all">
                       {line}
                     </p>
                   ))}
@@ -143,9 +139,9 @@ export default async function BanniereLinkedInPage({ params }) {
               ))}
             </div>
 
-            <div className="border-accent/40 bg-primary-100/50 dark:bg-dark-200/50 mt-10 rounded-xl border border-dashed p-5">
-              <p className="font-jakarta text-paragraph text-sm leading-relaxed dark:text-gray-200">
-                <strong className="text-paragraph dark:text-white">{b.tipLead}</strong> {b.tipBody}
+            <div className="border-accent/40 bg-primary-100/50 mt-10 rounded-xl border border-dashed p-5">
+              <p className="font-jakarta text-paragraph text-sm leading-relaxed">
+                <strong className="text-paragraph">{b.tipLead}</strong> {b.tipBody}
               </p>
             </div>
           </div>

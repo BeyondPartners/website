@@ -33,7 +33,7 @@ const Feature = () => {
     },
   ]
   return (
-    <section className="dark:bg-dark-300 relative bg-white pb-20">
+    <section className="relative bg-white pb-20">
       <div className="container">
         <div className="mx-auto mb-16 max-w-[550px] text-center">
           <p className="section-tagline">Get started</p>
@@ -44,10 +44,10 @@ const Feature = () => {
         </div>
         <div className="grid grid-cols-3 gap-8 max-md:grid-cols-1">
           {userManageCard?.map((userCard) => (
-            <div className="rounded-medium shadow-nav dark:bg-dark-200 bg-white p-2.5" key={userCard.id}>
-              <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5 dark:border-gray-600">
-                <Image src={userCard.img} alt="image" className="mb-10 inline-block w-full rounded dark:hidden" />
-                <Image src={userCard.darkImg} alt="image" className="mb-10 hidden w-full rounded dark:inline-block" />
+            <div className="rounded-medium shadow-nav bg-white p-2.5" key={userCard.id}>
+              <div className="h-full rounded border border-dashed border-gray-100 p-10 max-lg:p-5">
+                <Image src={userCard.img} alt="image" className="mb-10 inline-block w-full rounded" />
+                <Image src={userCard.darkImg} alt="image" className="mb-10 hidden w-full rounded" />
                 <h3 className="mb-2.5 leading-8">{userCard.title}</h3>
                 <p>{userCard.description}</p>
               </div>

@@ -16,7 +16,7 @@ const Hero = () => {
   const ref = useRef(null)
   const controlAnimation = useWhileInView(ref)
   return (
-    <section className="hero dark:bg-dark-300 relative bg-white pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25 max-md:pb-[70px]">
+    <section className="hero relative bg-white pt-[230px] pb-[140px] max-lg:pt-[160px] max-lg:pb-25 max-md:pb-[70px]">
       <div className="container">
         <FadeUpAnimation className="relative z-10 grid grid-cols-12 items-center max-lg:gap-y-10">
           <div className="col-span-12 md:col-span-6 lg:col-span-5">
@@ -29,11 +29,11 @@ const Hero = () => {
               Discover the next level of customer engagement with our intuitive AI-driven solution today.
             </p>
             <form>
-              <div className="focus-within:border-primary dark:bg-dark-200 dark:focus-within:border-primary grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 transition-all duration-300 sm:pl-5 dark:border-[#31332F]">
+              <div className="focus-within:border-primary grid w-full max-w-[520px] grid-cols-12 items-center rounded-[60px] border border-gray-200 bg-white pe-1 pt-1 pb-1 pl-4 transition-all duration-300 sm:pl-5">
                 <input
                   type="text"
                   placeholder="Enter your email"
-                  className="placeholder:text-light text-light xs:col-span-8 col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] outline-none focus:outline-none dark:placeholder:text-[#A1A49D]"
+                  className="placeholder:text-light text-light xs:col-span-8 col-span-8 bg-transparent leading-[1.75] text-[#A1A49D] outline-none focus:outline-none"
                 />
                 <button className="btn max-1xl:!px-3 max-1xl:!text-sm xs:col-span-4 col-span-4">Get Started</button>
               </div>
@@ -52,12 +52,8 @@ const Hero = () => {
                     animate={controlAnimation}
                     variants={fadeUpAnimation}
                     className="h-full w-full">
-                    <Image src={chatbotImage} alt="chatbot-hero-dark" className="h-full w-full dark:hidden" />
-                    <Image
-                      src={chatbotImageDark}
-                      alt="chatbot-hero-dark"
-                      className="hidden h-full w-full dark:inline-block"
-                    />
+                    <Image src={chatbotImage} alt="chatbot-hero-dark" className="h-full w-full" />
+                    <Image src={chatbotImageDark} alt="chatbot-hero-dark" className="hidden h-full w-full" />
                   </motion.div>
                   <motion.div
                     initial="initial"
@@ -65,8 +61,8 @@ const Hero = () => {
                     animate={controlAnimation}
                     variants={fadeUpAnimationDelay}
                     className="max-1xl:left-[-120px] max-1xl:h-[300px] max-1xl:w-[300px] max-xs:left-[-30px] max-xs:top-[230px] absolute top-[170px] left-[-220px] max-lg:top-[90px] max-lg:-left-25 max-lg:w-[200px] max-md:top-[170px] max-md:h-auto max-md:w-auto">
-                    <Image src={chatbotImageShapeOne} alt="shapes" className="dark:hidden" />
-                    <Image src={chatbotImageShapeOneDark} alt="shapes" className="hidden dark:inline-block" />
+                    <Image src={chatbotImageShapeOne} alt="shapes" className="" />
+                    <Image src={chatbotImageShapeOneDark} alt="shapes" className="hidden" />
                   </motion.div>
                   <motion.div
                     initial="initial"
@@ -74,8 +70,8 @@ const Hero = () => {
                     animate={controlAnimation}
                     variants={fadeUpAnimationDelay}
                     className="max-1xl:w-[220px] max-xs:right-[-40px] absolute top-[150px] right-[-100px] max-lg:top-[90px] max-lg:w-[180px] max-md:top-[150px] max-md:h-auto max-md:w-auto">
-                    <Image src={chatbotImageShapeTwo} alt="shapes" className="dark:hidden" />
-                    <Image src={chatbotImageShapeTwoDark} alt="shapes" className="hidden dark:inline-block" />
+                    <Image src={chatbotImageShapeTwo} alt="shapes" className="" />
+                    <Image src={chatbotImageShapeTwoDark} alt="shapes" className="hidden" />
                   </motion.div>
                 </div>
               </div>
