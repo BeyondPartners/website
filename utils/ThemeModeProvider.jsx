@@ -6,7 +6,9 @@ import { ThemeProvider as NextThemesProvider } from 'next-themes'
 // l'écart serveur/client (voir suppressHydrationWarning sur <html>).
 export function ThemeModeProvider({ children, ...props }) {
   return (
-    <NextThemesProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange {...props}>
+    // Le site n'est conçu qu'en clair : on ignore le mode sombre du téléphone ou de l'ordinateur,
+    // sinon la classe `dark` rend le logo, les icônes et la bannière cookies illisibles.
+    <NextThemesProvider attribute="class" forcedTheme="light" enableSystem={false} disableTransitionOnChange {...props}>
       {children}
     </NextThemesProvider>
   )
