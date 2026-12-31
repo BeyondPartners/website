@@ -47,6 +47,12 @@ export function middleware(request) {
     return NextResponse.next()
   }
 
+  // Landing de Candi : servie par un autre projet Vercel (rewrites de next.config.js).
+  // /candi/cga reste une page de ce site et passe par la redirection de langue.
+  if (pathname === '/candi' || pathname.startsWith('/candi/_next/') || pathname.startsWith('/candi/images/')) {
+    return NextResponse.next()
+  }
+
   if (pathnameHasLocale(pathname)) {
     const locale = /** @type {'fr' | 'en'} */ (pathname.split('/')[1])
     const requestHeaders = new Headers(request.headers)
